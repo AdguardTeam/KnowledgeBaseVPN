@@ -28,8 +28,8 @@ By default, automation is disabled, and AdGuard VPN silently ignores all incomin
 
 To prevent third-party apps from controlling your VPN without your knowledge, all commands are secured with a password. When you first install the app, AdGuard VPN generates a random 8-character password consisting of Latin letters and digits. The password is displayed in plain text on the *Automation* screen.
 
-* **To change the password**: Tap *Password*, enter a new password (at least 4 characters), and tap *Save*.
-* **To copy the password**: Tap the copy icon next to the password. This copies the formatted string `password:<your_password>`, which can be pasted directly into your tasker app’s *Extra* field.
+- **To change the password**: Tap *Password*, enter a new password (at least 4 characters), and tap *Save*.
+- **To copy the password**: Tap the copy icon next to the password. This copies the formatted string `password:<your_password>`, which can be pasted directly into your tasker app’s *Extra* field.
 
 :::note
 
@@ -54,12 +54,15 @@ Every intent sent to AdGuard VPN must target the specific broadcast receiver and
 AdGuard VPN supports two main actions specified in the *Action* field:
 
 #### `connect`
+
 Initiates a VPN connection. When sent without additional parameters, AdGuard VPN connects to the location currently selected in the app.
 
 #### `disconnect`
+
 Disconnects the current VPN session.
 
 #### Connecting to a specific location
+
 To connect to a specific server location, add the `city:<CityName>` parameter to the intent extras alongside the `connect` action. If the VPN is already connected to another server, it will automatically reconnect to the specified city.
 
 Example: `city:Frankfurt`
@@ -72,6 +75,7 @@ When specifying a city, keep in mind the following rules:
 1. **Subscription level**: Attempting to connect to a premium location with a free account will fail and display an error toast message.
 
 #### Silent execution
+
 By default, AdGuard VPN displays toast messages confirming actions or reporting errors. To suppress toast notifications, add the extra parameter `quiet:true`. Even when toasts are muted, Android system status notifications will still appear.
 
 ### Example: Setting up automation in Tasker
@@ -98,7 +102,7 @@ To create a task in Tasker that connects AdGuard VPN to Frankfurt:
 
 1. Tap the back button to save the action.
 
-![Intent fields *mobile](https://cdn.adguard-vpn.com/content/kb/vpn/android/tasker-send-intent.png)
+![Intent fields](https://cdn.adguard-vpn.com/content/kb/vpn/android/tasker-send-intent.png)
 
 Once saved, link the task to any Tasker profile or trigger, such as launching an app, joining a Wi-Fi network, or reaching a specific time.
 
