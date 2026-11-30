@@ -24,7 +24,7 @@ Before setting up automation rules, ensure the following requirements are met:
 
 By default, automation is disabled, and AdGuard VPN silently ignores all incoming commands. To enable the feature, open AdGuard VPN and go to *Settings* → *General* → *Advanced* → *Automation*. You can turn on the feature directly on the *Advanced* settings screen or by using the toggle on the *Automation* screen.
 
-![Automation toggle](https://cdn.adguard-vpn.com/content/kb/vpn/android/automation_en.png)
+![Automation toggle *mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/automation_en.png)
 
 To prevent third-party apps from controlling your VPN without your knowledge, all commands are secured with a password. When you first install the app, AdGuard VPN generates a random 8-character password consisting of Latin letters and digits. The password is displayed in plain text on the *Automation* screen.
 
