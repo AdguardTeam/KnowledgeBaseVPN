@@ -10,7 +10,7 @@ This article applies to AdGuard VPN for Android v2.18 or later. The automation f
 
 Many people choose Android because they like customizing settings and want complete control over their devices. If you prefer not to toggle your VPN manually throughout the day, you can automate AdGuard VPN using third-party automation apps such as [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm), [MacroDroid](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid), [Automate](https://play.google.com/store/apps/details?id=com.llamalab.automate), and similar tools.
 
-The *Automation* feature enables AdGuard VPN to receive and execute control commands (called "intents") from these apps. By configuring tasks and profiles in your automation app, you can have AdGuard VPN adapt automatically to your daily routines — for example, connecting when you launch specific apps or join untrusted public Wi-Fi networks, switching locations based on a schedule, or disconnecting when you arrive home.
+The *Automation* feature enables AdGuard VPN to receive and execute control commands (called “intents.”) By configuring tasks and profiles in your automation app, you can have AdGuard VPN adapt automatically to your daily routines — for example, connecting when you launch specific apps or join untrusted public Wi-Fi networks, switching locations based on a schedule, or disconnecting when you arrive home.
 
 ## Prerequisites
 
@@ -82,7 +82,7 @@ When specifying a city, keep in mind the following rules:
 
    Localized names fall under the same rule: the name must match what the app displays in the current interface language. With a Polish interface the location appears as `Warszawa`, so passing `city:Warsaw` fails with *No location found for this city* — use `city:Warszawa`.
 
-1. **Virtual locations**: For virtual locations, specify only the city name without the "(Virtual)" tag. For example, if the list displays `Mumbai (Virtual)`, use `city:Mumbai`.
+1. **Virtual locations**: For virtual locations, specify only the city name without the “*(Virtual)*” tag. For example, if the list displays `Mumbai (Virtual)`, use `city:Mumbai`.
 1. **Location priority**: If a city has both a standard and a virtual location, the standard location is selected. If multiple locations match the name, AdGuard VPN selects the server with the lowest ping.
 1. **Subscription level**: Attempting to connect to a premium location with a free account will fail and display an error toast message.
 
@@ -136,8 +136,8 @@ Because automation apps send intents in the background without built-in executio
 | `Check the automation password and try again` | The password parameter was missing, incorrect, or formatted improperly. |
 | `Couldn’t recognize the task from the Action field` | The value in the *Action* field was missing or not recognized as `connect` or `disconnect`. |
 | `Log in to AdGuard VPN to connect` | You are currently logged out. Open the app and sign in to your account. |
-| `Open AdGuard VPN and allow it to set up a VPN connection` | AdGuard VPN lacks Android permission to set up a VPN tunnel. Open the app and connect manually once. If notifications are enabled, a system notification is shown instead. |
-| `Open AdGuard VPN to connect` | Android restricted the app from starting a VPN connection from the background. Open the app manually. If notifications are enabled, a system notification is shown instead. |
-| `No location found for this city` | The city name was not found. Verify the spelling, ensure correct capitalization, and confirm the language matches your app settings. |
-| `This location is available only with a premium subscription` | The requested server requires an active paid subscription. |
-| `Couldn’t load locations. Try again later` | The app failed to fetch the server list. Check your network connection and try again later. |
+| `Open AdGuard VPN and allow it to set up a VPN connection` | AdGuard VPN lacks Android permission to set up a VPN tunnel. Open the app and connect manually once. If notifications are enabled, you will receive a notification instead. |
+| `Open AdGuard VPN to connect` | Android restricted the app from establishing a VPN connection in the background. Open the app manually. If notifications are enabled, you will receive a notification instead. |
+| `No location found for this city` | The city was not found. Verify the spelling, ensure correct capitalization, and make sure the name matches the app’s interface language. |
+| `This location is available only with a premium subscription` | The requested server requires an active AdGuard VPN subscription. |
+| `Couldn’t load locations. Try again later` | The app failed to fetch the server list. Check your Internet connection and try reconnecting. |
