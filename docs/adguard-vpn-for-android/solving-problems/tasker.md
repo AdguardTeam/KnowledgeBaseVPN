@@ -29,7 +29,7 @@ By default, automation is disabled, and AdGuard VPN silently ignores all incomin
 To prevent third-party apps from controlling your VPN without your knowledge, all commands are secured with a password. When you first install the app, AdGuard VPN generates a random 8-character password consisting of Latin letters and digits. The password is displayed in plain text on the *Automation* screen.
 
 - **To change the password**: Tap *Password*, enter a new password (at least 4 characters), and tap *Save*.
-- **To copy the password**: Tap the copy icon next to the password. This copies the formatted string `password:<your_password>`, which can be pasted directly into your tasker app’s *Extra* field.
+- **To copy the password**: Tap the copy icon next to the password. This copies the formatted string `password:<your_password>`, which can be pasted directly into your automation app’s *Extra* field.
 
 :::note
 
