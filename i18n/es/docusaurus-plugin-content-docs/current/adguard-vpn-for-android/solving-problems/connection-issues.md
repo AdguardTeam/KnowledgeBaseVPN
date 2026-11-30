@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting AdGuard VPN connection issues
-sidebar_position: 8
+sidebar_position: 2
 ---
 
 AdGuard VPN connection issues are typically either network-related (affecting specific Wi-Fi networks) or device-related (occurring across all connections). The following sections will help you identify and resolve these issues. Before proceeding, ensure you’re using the latest version of AdGuard VPN and have tried restarting both your device and router.
@@ -13,7 +13,7 @@ When AdGuard VPN isn’t working properly on a particular Wi-Fi network:
 
    - Other VPNs (running simultaneously)
    - Firewalls (blocking VPN traffic)
-   - Network filters (for example, built-in Internet filters on Keenetic routers, refer to the [manufacturer’s guide](https://help.keenetic.com/hc/en-us/articles/4415711575698-Content-filtering-and-ad-blocking-options) for details)
+   - Filtros de red (por ejemplo, filtros de Internet integrados en los routers Keenetic; consulte la [guía del fabricante](https://help.keenetic.com/hc/en-us/articles/4415711575698-Content-filtering-and-ad-blocking-options) para obtener más información)
 
 2. Disable conflicting services and settings
 
@@ -29,3 +29,7 @@ Check system time settings — incorrect date and time may block the app from co
 - Manually set correct time if needed
 
 If the problem persists, please contact the AdGuard VPN support team at support@adguard-vpn.com.
+
+## Related articles
+
+- [How to collect and send logs](/adguard-vpn-for-android/solving-problems/logs/)

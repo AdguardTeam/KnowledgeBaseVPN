@@ -1,6 +1,6 @@
 ---
 title: 로그 수집 및 전송 방법
-sidebar_position: 1
+sidebar_position: 3
 ---
 
 If you encounter any problems while using AdGuard VPN for Mac, you can inform us about it by sending application logs.
@@ -15,7 +15,7 @@ If you encounter any problems while using AdGuard VPN for Mac, you can inform us
 
 1. 열리는 양식에 이메일 주소를 입력하고 발견한 오류를 설명하고 이 오류가 언제 발생했는지 알려주세요. If you can’t reproduce the problem, specify as accurately as possible when it last occurred.
 
-1. There is a check mark next to the **Send detailed system info**, which means that when you send a report, you also send logs.
+1. **자세한 시스템 정보 보내기** 옆에 확인 표시가 있습니다. 즉, 보고서를 보낼 때 로그도 함께 보냅니다.
 
 :::note
 
@@ -39,7 +39,7 @@ If you encounter any problems while using AdGuard VPN for Mac, you can inform us
 
 1. 열리는 양식에 이메일 주소를 입력하고 발견한 오류를 설명하고 이 오류가 언제 발생했는지 알려주세요.
 
-1. Make sure that there is a check mark next to **Send detailed system info** and click **Send**.
+1. **자세한 시스템 정보 보내기** 옆에 확인 표시가 있는지 확인하고 **전송**을 누릅니다.
 
 :::note
 
@@ -48,3 +48,8 @@ If for some reason it is more convenient for you to send us logs in another way,
 :::
 
 이 섹션은 정기적으로 업데이트됩니다. 이 섹션에서 문제에 대한 해결책을 찾지 못한 경우, support@adguard-vpn.com으로 AdGuard 기술 지원에 문의해 주세요.
+
+## Related articles
+
+- [Troubleshooting AdGuard VPN connection issues](/adguard-vpn-for-mac/solving-problems/connection-issues/)
+- [Advanced settings](/adguard-vpn-for-mac/features/advanced-settings/)

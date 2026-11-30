@@ -1,6 +1,6 @@
 ---
 title: Cómo recopilar y enviar registros
-sidebar_position: 1
+sidebar_position: 3
 ---
 
 If you encounter any problems while using AdGuard VPN for Mac, you can inform us about it by sending application logs.
@@ -15,7 +15,7 @@ De forma predeterminada, AdGuard VPN para Mac utiliza el nivel de registro está
 
 1. En el formulario abierto, introduzca su dirección de correo electrónico para recibir comentarios y describa el error encontrado, incluyendo la hora en que se produjo. If you can’t reproduce the problem, specify as accurately as possible when it last occurred.
 
-1. There is a check mark next to the **Send detailed system info**, which means that when you send a report, you also send logs.
+1. Hay una marca de verificación junto a **Enviar información detallada sobre el sistema**, lo que significa que cuando se envía un informe, también se envían los registros.
 
 :::note
 
@@ -39,7 +39,7 @@ En la mayoría de los casos, el nivel de registro por defecto es suficiente para
 
 1. En el formulario abierto, introduzca su dirección de correo electrónico para recibir comentarios y describa el error encontrado, incluyendo la hora en que se produjo.
 
-1. Make sure that there is a check mark next to **Send detailed system info** and click **Send**.
+1. Asegúrese de que haya una marca de verificación junto a **enviar información detallada del sistema** y haga clic en **Enviar**.
 
 :::note
 
@@ -48,3 +48,8 @@ If for some reason it is more convenient for you to send us logs in another way,
 :::
 
 Esta sección se actualiza regularmente. Si no ha encontrado una solución a su problema en los artículos proporcionados en esta sección, comuníquese con el soporte técnico de AdGuard en support@adguard-vpn.com.
+
+## Related articles
+
+- [Troubleshooting AdGuard VPN connection issues](/adguard-vpn-for-mac/solving-problems/connection-issues/)
+- [Advanced settings](/adguard-vpn-for-mac/features/advanced-settings/)

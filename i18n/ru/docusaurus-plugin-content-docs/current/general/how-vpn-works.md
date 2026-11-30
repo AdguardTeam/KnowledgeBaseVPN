@@ -77,14 +77,19 @@ AdGuard VPN использует [TrustTunnel](https://trusttunnel.org/) — с�
 
 В настоящее время AdGuard VPN доступен как:
 
-- [Браузерное расширение](/adguard-vpn-browser-extension/overview) для Chrome, Edge, Firefox и Opera
+- [Браузерное расширение](/adguard-vpn-browser-extension/) для Chrome, Edge, Firefox и Opera
 
-- Мобильное приложение для [Android](/adguard-vpn-for-android/overview) и [iOS](/adguard-vpn-for-ios/overview)
+- Мобильное приложение для [Android](/adguard-vpn-for-android/) и [iOS](/adguard-vpn-for-ios/)
 
-- Десктопное приложение для [Windows](/adguard-vpn-for-windows/overview) и [Mac](/adguard-vpn-for-mac/overview)
+- Десктопное приложение для [Windows](/adguard-vpn-for-windows/) и [Mac](/adguard-vpn-for-mac/)
 
 - Интерфейс командной строки для [Linux, Mac и некоторых роутеров](/adguard-vpn-for-linux/)
 
-- VPN-клиент для [роутеров](/general/set-up-adguard-vpn-on-your-router/)
+- VPN-клиент для [роутеров](/adguard-vpn-for-routers/)
 
 [Подробнее о функциях AdGuard VPN](https://adguard-vpn.com/welcome.html)
+
+## Ещё по теме
+
+- [Чем хорош AdGuard VPN](/general/why-adguard-vpn/)
+- [Какое шифрование используется в AdGuard VPN](/general/adguard-vpn-encryption/)

@@ -1,6 +1,6 @@
 ---
 title: Установка и удаление
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 ## Системные требования
@@ -42,4 +42,9 @@ AdGuard VPN может быть установлен на устройствах
 
 ![Удалить *mobile_border](https://cdn.adguardvpn.com/content/kb/vpn/ios/2.2/quick-action-menu.png)
 
-Узнайте больше об AdGuard VPN для iOS [в этой статье](/adguard-vpn-for-ios/overview).
+Узнайте больше об AdGuard VPN для iOS [в этой статье](/adguard-vpn-for-ios/).
+
+## Ещё по теме
+
+- [AdGuard VPN удалили из App Store](/adguard-vpn-for-ios/solving-problems/app-store/)
+- [Как установить AdGuard VPN на старые версии ОС](/general/older_os/)

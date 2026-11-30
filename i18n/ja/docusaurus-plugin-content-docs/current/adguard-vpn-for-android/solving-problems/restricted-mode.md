@@ -71,3 +71,8 @@ In some cases restricted user accounts are created implicitly and cannot be remo
 - 下にスクロールして、「**デュアルアプリ**」をタップ
 - Remove all apps from the list;
 - 端末を再起動する
+
+## Related articles
+
+- [How to protect AdGuard VPN from being disabled by the system](/adguard-vpn-for-android/solving-problems/background-work/)
+- [How to collect and send logs](/adguard-vpn-for-android/solving-problems/logs/)

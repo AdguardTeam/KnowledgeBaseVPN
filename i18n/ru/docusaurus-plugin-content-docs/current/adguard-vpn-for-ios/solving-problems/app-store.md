@@ -1,6 +1,6 @@
 ---
 title: AdGuard VPN удалили из App Store
-sidebar_position: 1
+sidebar_position: 2
 ---
 
 В некоторых странах AdGuard VPN недоступен в App Store. Если это ваш случай, есть два способа скачать приложение:
@@ -70,3 +70,8 @@ sidebar_position: 1
 Вот и всё! Теперь попробуйте [скачать AdGuard VPN из App Store](https://apps.apple.com/us/app/adguard-vpn-unlimited-fast/id1525373602) ещё раз.
 
 Таким образом вы всегда сможете вернуться к учётной записи по умолчанию.
+
+## Ещё по теме
+
+- [Установка и удаление](/adguard-vpn-for-ios/installation/)
+- [Как установить AdGuard VPN на старые версии ОС](/general/older_os/)
