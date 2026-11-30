@@ -5,7 +5,7 @@ sidebar_position: 4
 
 The owners of phones and tablets running the Android 7+ operating system might face the problem caused by using **a profile with Restricted Mode**. If you have such a profile, **AdGuard VPN**, like other applications that use VPN, gets restrictions on selective handling of VPN traffic. Also, one of the reasons for this problem may be using **Dual App/Dual Messenger profile** on your device. Below are described the recommendations that you can apply when this problem occurs.
 
-## Solutions
+## Løsninger
 
 You have two ways to solve the issue:
 
@@ -71,3 +71,8 @@ Owners of **LG** or **Samsung** phones may also encounter a similar issue. It ca
 - Scroll down and then press **Dual App**;
 - Remove all apps from the list;
 - Reboot your device.
+
+## Related articles
+
+- [How to protect AdGuard VPN from being disabled by the system](/adguard-vpn-for-android/solving-problems/background-work/)
+- [How to collect and send logs](/adguard-vpn-for-android/solving-problems/logs/)

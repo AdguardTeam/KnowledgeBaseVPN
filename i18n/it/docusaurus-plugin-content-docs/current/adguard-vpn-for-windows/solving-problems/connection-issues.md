@@ -1,32 +1,32 @@
 ---
-title: Troubleshooting AdGuard VPN connection issues
-sidebar_position: 3
+title: "Risoluzione dei problemi di connessione di AdGuard VPN "
+sidebar_position: 2
 ---
 
-AdGuard VPN connection issues are typically either network-related (affecting specific Wi-Fi networks) or device-related (occurring across all connections). The following sections will help you identify and resolve these issues. Before proceeding, ensure you’re using the latest version of AdGuard VPN and have tried restarting both your device and router.
+I problemi di connessione di AdGuard VPN sono in genere correlati alla rete (riguardano reti Wi-Fi specifiche) o al dispositivo (si verificano su tutte le connessioni). Le sezioni seguenti ti aiuteranno a identificare e risolvere questi problemi. Prima di procedere, assicurati di utilizzare la versione più recente di AdGuard VPN e di aver provato a riavviare sia il dispositivo che il router.
 
-## Connection issues on specific Wi-Fi networks
+## Problemi di connessione su reti Wi-Fi specifiche
 
-When AdGuard VPN isn’t working properly on a particular Wi-Fi network:
+Quando AdGuard VPN non funziona correttamente su una particolare rete Wi-Fi:
 
-1. Check the router settings and active services. Some of them may interfere with AdGuard VPN:
+1. Controllare le impostazioni del router e i servizi attivi. Alcuni di essi potrebbero interferire con AdGuard VPN:
 
-   - Other VPNs (running simultaneously)
-   - Firewalls (blocking VPN traffic)
-   - Network filters (for example, built-in Internet filters on Keenetic routers, refer to the [manufacturer’s guide](https://help.keenetic.com/hc/en-us/articles/4415711575698-Content-filtering-and-ad-blocking-options) for details)
+   - Altre VPN (in esecuzione contemporaneamente)
+   - Firewall (che bloccano il traffico VPN)
+   - Filtri di rete (ad esempio, filtri Internet integrati nei router Keenetic, fare riferimento alla [guida del produttore](https://help.keenetic.com/hc/en-us/articles/4415711575698-Content-filtering-and-ad-blocking-options) per i dettagli)
 
-2. Disable conflicting services and settings
+2. Disattivare i servizi e le impostazioni in conflitto
 
-3. Restart your router and relaunch AdGuard VPN
+3. Riavvia il router e riapri AdGuard VPN
 
-If the problem persists, please contact the AdGuard VPN support team at support@adguard-vpn.com.
+Se il problema persiste, contatta l'assistenza di AdGuard VPN all'indirizzo support@adguard-vpn.com.
 
-## Connection issues on one device
+## Problemi di connessione su un dispositivo
 
-Check system time settings — incorrect date and time may block the app from connecting to the server.
+Controlla le impostazioni dell'ora di sistema: data e ora errate potrebbero impedire all'app di connettersi al server.
 
-- Enable automatic time synchronization
-- Manually set correct time if needed
+- Abilita la sincronizzazione automatica dell'ora
+- Imposta manualmente l'ora e la data corretta se necessario
 
 If the problem persists, follow the steps:
 
@@ -39,3 +39,8 @@ If the problem persists, follow the steps:
 2. Restart your PC and check if the issue is resolved.
 
 If the problem persists, please contact the AdGuard VPN support team at support@adguard-vpn.com.
+
+## Related articles
+
+- [How to collect and send logs](/adguard-vpn-for-windows/solving-problems/logs/)
+- [Advanced settings](/adguard-vpn-for-windows/features/advanced-settings/)

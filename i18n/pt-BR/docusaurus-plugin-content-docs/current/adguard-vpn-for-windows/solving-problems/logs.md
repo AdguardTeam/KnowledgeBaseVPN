@@ -1,6 +1,6 @@
 ---
 title: Como coletar e enviar logs
-sidebar position: 1
+sidebar_position: 4
 ---
 
 If you encounter any problems while using AdGuard VPN for Windows, you can inform us about it. We would appreciate it if you also send application logs, as they help us resolve issues much quicker.
@@ -9,11 +9,11 @@ If you encounter any problems while using AdGuard VPN for Windows, you can infor
 
 By default, AdGuard VPN for Windows uses the standard logging level, which is the basic collection of data about running processes of the app. To send these logs, follow the next steps:
 
-1. Open AdGuard VPN for Windows and, if possible, repeat the actions that led to the error. Note the exact time when this error occurred.
+1. Abra o AdGuard VPN para Windows e, se possível, repita as ações que levaram ao erro. Observe a hora exata em que esse erro ocorreu.
 
 1. Click **Support** (in the menu above) → **Report a bug**.
 
-1. In the opened form, enter your email address for feedback and describe the error found, including the time when this error occurred. If you can’t reproduce the problem, specify as accurately as possible when it last occurred.
+1. No formulário aberto, insira seu endereço de e-mail para contato e descreva o erro encontrado, incluindo a hora em que o erro ocorreu. Se você não conseguir reproduzir o problema, especifique o mais precisamente possível quando ele ocorreu pela última vez.
 
 1. There is a check mark next to the **Send detailed system info**, which means that when you send a report, you also send logs.
 
@@ -82,3 +82,8 @@ If you encounter any problems while trying to export logs, there is an alternati
 1. Send it to our support team
 
 :::
+
+## Related articles
+
+- [Troubleshooting AdGuard VPN connection issues](/adguard-vpn-for-windows/solving-problems/connection-issues/)
+- [Advanced settings](/adguard-vpn-for-windows/features/advanced-settings/)

@@ -1,6 +1,6 @@
 ---
-title: Installation and removal
-sidebar_position: 2
+title: Installation et désinstallation
+sidebar_position: 3
 ---
 
 ## Configuration requise
@@ -63,20 +63,24 @@ In case regular uninstall doesn’t work for any reason, you can try to use an a
 
 AdGuard VPN is successfully uninstalled!
 
-#### Running the uninstaller in console mode
+#### Exécution du programme de désinstallation en mode console
 
 Besides running the advanced uninstaller in its user-interactive mode, you can also use command-line arguments to uninstall AdGuard VPN for Windows. To do this, follow the instructions below:
 
 1. Open Command Prompt by typing *cmd* from the Start menu.
-2. Use `/console` to run the uninstaller in console mode, without the interactive UI. All the command-line parameters below will be ignored if the `/console` mode is not activated.
+2. Utilisez `/console` pour exécuter le programme de désinstallation en mode console, sans l'interface utilisateur interactive. Tous les paramètres de ligne de commande ci-dessous seront ignorés si le mode `/console` n'est pas activé.
 3. Use `/vpn` to uninstall AdGuard for Windows. It should look like this:
 
    `Adguard.UninstallUtility.exe /console /vpn`
 
-4. You can also use `/advanced` to force the uninstaller to run in *Advanced mode* and `/settings` to force the uninstaller to remove user settings along with the application.
+4. Vous pouvez également utiliser `/advanced` pour forcer le désinstalleur à s'exécuter en *mode Avancé* et `/settings` pour forcer le désinstalleur à supprimer les paramètres utilisateur ainsi que l'application-même.
 
 :::note
 
 The use of the parameters `/console` and `/vpn` is necessary for a successful uninstall. The parameters `/advanced` and `/settings` are optional.
 
 :::
+
+## Related articles
+
+- [Common installer errors](/adguard-vpn-for-windows/solving-problems/common-installer-errors/)

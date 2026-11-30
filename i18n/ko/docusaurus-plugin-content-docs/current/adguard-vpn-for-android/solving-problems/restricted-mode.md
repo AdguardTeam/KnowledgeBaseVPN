@@ -71,3 +71,8 @@ Android 기기에서 사용자 계정을 관리하는 방법은 [여기](https:/
 - 아래로 스크롤한 다음 **듀얼 앱**를 누릅니다.
 - 목록에서 모든 앱을 제거합니다.
 - 기기를 재부팅합니다.
+
+## Related articles
+
+- [How to protect AdGuard VPN from being disabled by the system](/adguard-vpn-for-android/solving-problems/background-work/)
+- [How to collect and send logs](/adguard-vpn-for-android/solving-problems/logs/)
