@@ -1,6 +1,6 @@
 ---
-title: How to automate AdGuard VPN for Android
-sidebar_position: 9
+title: Automation
+sidebar_position: 7
 ---
 :::info
 
@@ -10,17 +10,17 @@ This article applies to AdGuard VPN for Android v2.18 or later. The automation f
 
 Many people choose Android because they like customizing settings and want complete control over their devices. If you prefer not to toggle your VPN manually throughout the day, you can automate AdGuard VPN using third-party automation apps such as [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm), [MacroDroid](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid), [Automate](https://play.google.com/store/apps/details?id=com.llamalab.automate), and similar tools.
 
-AdGuard VPN provides a built-in interface that allows these apps to send control commands called "intents." By configuring tasks and profiles in your automation app, you can have AdGuard VPN adapt automatically to your daily routines — for example, connecting when you launch specific apps or join untrusted public Wi-Fi networks, switching locations based on a schedule, or disconnecting when you arrive home.
+The *Automation* feature enables AdGuard VPN to receive and execute control commands (called "intents") from these apps. By configuring tasks and profiles in your automation app, you can have AdGuard VPN adapt automatically to your daily routines — for example, connecting when you launch specific apps or join untrusted public Wi-Fi networks, switching locations based on a schedule, or disconnecting when you arrive home.
 
-### Prerequisites
+## Prerequisites
 
 Before setting up automation rules, ensure the following requirements are met:
 
 1. **You are logged into the app**: AdGuard VPN requires an active account session to establish connections.
 1. **VPN permissions are granted**: Android must allow AdGuard VPN to establish a VPN tunnel. If you have just installed the app, open it and connect manually once to grant the necessary system permission.
-1. **App notifications are enabled**: Android suppresses toast messages from apps running in the background if their notifications are disabled. Keeping notifications turned on ensures you see command execution feedback. The *Automation* screen in AdGuard VPN warns you if notifications are turned off.
+1. **App notifications are enabled**: Android suppresses toast messages (short pop-up messages) from apps running in the background if their notifications are disabled. Keeping notifications turned on ensures you see command execution feedback. The *Automation* screen in AdGuard VPN warns you if notifications are turned off.
 
-### Setting up automation in AdGuard VPN
+## Setting up automation in AdGuard VPN
 
 By default, automation is disabled, and AdGuard VPN silently ignores all incoming commands. To enable the feature, open AdGuard VPN and go to *Settings* → *General* → *Advanced* → *Automation*. You can turn on the feature directly on the *Advanced* settings screen or by using the toggle on the *Automation* screen.
 
@@ -37,48 +37,60 @@ Passwords are case-sensitive. While all-numeric passwords are supported, automat
 
 :::
 
-### Required intent parameters
+## Required intent fields
 
-Every intent sent to AdGuard VPN must target the specific broadcast receiver and contain the following fields:
+Every intent sent to AdGuard VPN must be addressed to the app’s broadcast receiver and contain the following fields:
 
 | Field | Value |
 | :--- | :--- |
 | **Package** | `com.adguard.vpn` |
 | **Class** | `com.adguard.vpn.receivers.AutomationReceiver` |
-| **Target** | `Broadcast Receiver` |
-| **Action** | `connect` or `disconnect` |
-| **Extra** | `password:<your_password>` |
+| **Action** | `connect` or `disconnect` — see the *Available actions* section below |
+| **Extra** | `password:<your_password>`, plus optional parameters if needed |
 
-### Available actions and parameters
+The *Extra* field holds `key:value` pairs. The `password:<your_password>` pair is mandatory; optional parameters are passed the same way. In Tasker, each pair is entered on its own line in the *Extra* field — see the example below.
 
-AdGuard VPN supports two main actions specified in the *Action* field:
+:::note
 
-#### `connect`
+*Target: Broadcast Receiver* is not an intent field — it is a field of the automation app’s UI (in Tasker, for example). AdGuard VPN listens for broadcasts, so the intent must be delivered to a broadcast receiver. If you set *Target* to *Activity* or *Service* instead, the command never reaches AdGuard VPN.
 
-Initiates a VPN connection. When sent without additional parameters, AdGuard VPN connects to the location currently selected in the app.
+:::
 
-#### `disconnect`
+## Available actions
+
+The *Action* field accepts two values.
+
+### `connect`
+
+Initiates a VPN connection. When sent without additional parameters, AdGuard VPN connects to the location currently selected in the app. To connect to a specific location, add the `city:<CityName>` parameter described in the *Optional parameters* section below.
+
+### `disconnect`
 
 Disconnects the current VPN session.
 
-#### Connecting to a specific location
+## Optional parameters
 
-To connect to a specific server location, add the `city:<CityName>` parameter to the intent extras alongside the `connect` action. If the VPN is already connected to another server, it will automatically reconnect to the specified city.
+Optional parameters are extra `key:value` pairs passed in the same *Extra* field as the password.
 
-Example: `city:Frankfurt`
+### `city:<CityName>`
+
+Connects to a specific server location. Use it together with the `connect` action, for example `city:Frankfurt`. If the VPN is already connected to another server, it will automatically reconnect to the specified city.
 
 When specifying a city, keep in mind the following rules:
 
 1. **Language and case matching**: The city name is compared strictly and is case-sensitive. It must match the city name as displayed in the AdGuard VPN location list in the app’s current interface language (leading and trailing whitespace is trimmed). For example, if the location is listed as `Frankfurt`, passing `frankfurt` will fail. If you change the app interface language later, update your automation tasks accordingly.
+
+   Localized names fall under the same rule: the name must match what the app displays in the current interface language. With a Polish interface the location appears as `Warszawa`, so passing `city:Warsaw` fails with *No location found for this city* — use `city:Warszawa`.
+
 1. **Virtual locations**: For virtual locations, specify only the city name without the "(Virtual)" tag. For example, if the list displays `Mumbai (Virtual)`, use `city:Mumbai`.
 1. **Location priority**: If a city has both a standard and a virtual location, the standard location is selected. If multiple locations match the name, AdGuard VPN selects the server with the lowest ping.
 1. **Subscription level**: Attempting to connect to a premium location with a free account will fail and display an error toast message.
 
-#### Silent execution
+### `quiet:true`
 
-By default, AdGuard VPN displays toast messages confirming actions or reporting errors. To suppress toast notifications, add the extra parameter `quiet:true`. Even when toasts are muted, Android system status notifications will still appear.
+By default, AdGuard VPN displays toast messages confirming actions or reporting errors. To suppress them, add the parameter `quiet:true`. Even when toasts are muted, Android system status notifications will still appear.
 
-### Example: Setting up automation in Tasker
+## Example: Setting up automation in Tasker
 
 To create a task in Tasker that connects AdGuard VPN to Frankfurt:
 
@@ -108,13 +120,13 @@ Once saved, link the task to any Tasker profile or trigger, such as launching an
 
 :::note
 
-`city:Frankfurt` and `quiet:true` are optional and each parameter must be placed on its own line in Tasker’s *Extra* fields.
+`city:Frankfurt` and `quiet:true` are optional — the task works with the password alone.
 
 :::
 
 To set up a disconnect task, follow the same steps, but set *Action* to `disconnect` and omit the `city` parameter.
 
-### Troubleshooting and toast messages
+## Troubleshooting and toast messages
 
 Because automation apps send intents in the background without built-in execution feedback, toast messages provide immediate visual cues when you test your tasks. They help you quickly pinpoint setup errors — such as misspelled city names, invalid passwords, or missing system permissions — before you silence notifications with `quiet:true`.
 
