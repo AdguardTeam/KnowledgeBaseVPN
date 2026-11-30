@@ -71,3 +71,8 @@ Os proprietários de telefones **LG** ou **Samsung** também podem encontrar um 
 - Role para baixo e pressione **Dual App**;
 - Remova todos os aplicativos da lista;
 - Reinicie seu dispositivo.
+
+## Related articles
+
+- [How to protect AdGuard VPN from being disabled by the system](/adguard-vpn-for-android/solving-problems/background-work/)
+- [How to collect and send logs](/adguard-vpn-for-android/solving-problems/logs/)

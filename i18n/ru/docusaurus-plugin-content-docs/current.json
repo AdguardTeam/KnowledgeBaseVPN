@@ -88,7 +88,99 @@
     "description": "The label for category 'Solving problems' in sidebar 'sidebar'"
   },
   "sidebar.sidebar.category.Features": {
-    "message": "Features",
+    "message": "Функции",
     "description": "The label for category 'Features' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.general": {
+    "message": "Основные",
+    "description": "The label for category 'General' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.subscription": {
+    "message": "Подписка",
+    "description": "The label for category 'Subscription' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.common-questions": {
+    "message": "Частые вопросы",
+    "description": "The label for category 'Common questions' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.adguard-vpn-for-android": {
+    "message": "AdGuard  VPN для Android",
+    "description": "The label for category 'AdGuard VPN for Android' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.features-vpn-for-android": {
+    "message": "Функции",
+    "description": "The label for category 'Features' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.adguard-vpn-for-ios": {
+    "message": "AdGuard VPN для iOS",
+    "description": "The label for category 'AdGuard VPN for iOS' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.features-vpn-for-ios": {
+    "message": "Функции",
+    "description": "The label for category 'Features' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.adguard-vpn-for-windows": {
+    "message": "AdGuard VPN для Windows",
+    "description": "The label for category 'AdGuard VPN for Windows' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.features-vpn-for-windows": {
+    "message": "Функции",
+    "description": "The label for category 'Features' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.adguard-vpn-for-mac": {
+    "message": "AdGuard VPN для Mac",
+    "description": "The label for category 'AdGuard VPN for Mac' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.features-vpn-for-mac": {
+    "message": "Функции",
+    "description": "The label for category 'Features' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.adguard-vpn-browser-extension": {
+    "message": "Браузерное расширение AdGuard VPN",
+    "description": "The label for category 'AdGuard VPN Browser Extension' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.features-vpn-browser-extension": {
+    "message": "Функции",
+    "description": "The label for category 'Features' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.adguard-vpn-for-linux": {
+    "message": "AdGuard VPN для Linux",
+    "description": "The label for category 'AdGuard VPN for Linux' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.features-vpn-for-linux": {
+    "message": "Функции",
+    "description": "The label for category 'Features' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.installation-and-setup-vpn-for-linux": {
+    "message": "Установка и настройка",
+    "description": "The label for category 'Installation and setup' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.setting-up-on-a-router": {
+    "message": "Настройка на роутере",
+    "description": "The label for category 'Setting up on a router' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.solving-problems-vpn-for-linux": {
+    "message": "Решение проблем",
+    "description": "The label for category 'Solving problems' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.adguard-vpn-for-routers": {
+    "message": "AdGuard VPN для роутеров",
+    "description": "The label for category 'AdGuard VPN for routers' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.installation-vpn-for-routers": {
+    "message": "Установка",
+    "description": "The label for category 'Installation' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.community-guides": {
+    "message": "Инструкции",
+    "description": "The label for category 'Community guides' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.about-the-project": {
+    "message": "О проекте",
+    "description": "The label for category 'About the project' in sidebar 'sidebar'"
+  },
+  "sidebar.sidebar.category.miscellaneous": {
+    "message": "Разное",
+    "description": "The label for category 'Miscellaneous' in sidebar 'sidebar'"
   }
 }

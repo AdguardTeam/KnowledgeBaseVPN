@@ -1,19 +1,19 @@
 ---
 title: Comment collecter et envoyer des journaux
-sidebar position: 1
+sidebar_position: 4
 ---
 
 If you encounter any problems while using AdGuard VPN for Windows, you can inform us about it. We would appreciate it if you also send application logs, as they help us resolve issues much quicker.
 
 ## Standard logs
 
-By default, AdGuard VPN for Windows uses the standard logging level, which is the basic collection of data about running processes of the app. To send these logs, follow the next steps:
+By default, AdGuard VPN for Windows uses the standard logging level, which is the basic collection of data about running processes of the app. Pour envoyer ces journaux, procédez comme suit :
 
-1. Open AdGuard VPN for Windows and, if possible, repeat the actions that led to the error. Note the exact time when this error occurred.
+1. Ouvrez AdGuard VPN pour Windows et, si possible, répétez les actions qui ont conduit à l'erreur. Notez l'heure exacte à laquelle cette erreur s'est produite.
 
 1. Click **Support** (in the menu above) → **Report a bug**.
 
-1. In the opened form, enter your email address for feedback and describe the error found, including the time when this error occurred. If you can’t reproduce the problem, specify as accurately as possible when it last occurred.
+1. Dans le formulaire ouvert, saisissez votre adresse e-mail pour commentaires et décrivez l'erreur trouvée, y compris l'heure à laquelle cette erreur s'est produite. Si vous ne parvenez pas à reproduire le problème, indiquez aussi précisément que possible quand il s'est produit pour la dernière fois.
 
 1. There is a check mark next to the **Send detailed system info**, which means that when you send a report, you also send logs.
 
@@ -82,3 +82,8 @@ If you encounter any problems while trying to export logs, there is an alternati
 1. Send it to our support team
 
 :::
+
+## Related articles
+
+- [Troubleshooting AdGuard VPN connection issues](/adguard-vpn-for-windows/solving-problems/connection-issues/)
+- [Advanced settings](/adguard-vpn-for-windows/features/advanced-settings/)

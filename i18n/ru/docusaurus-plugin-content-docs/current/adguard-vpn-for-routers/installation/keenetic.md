@@ -1,12 +1,12 @@
 ---
 title: Установка на роутеры Keenetic
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 :::note
 Вы также можете установить и запустить AdGuard VPN для Linux на роутерах Keenetic. Этот метод требует глубоких технических знаний, но предоставляет доступ ко всем функциям AdGuard VPN.
 
-Для получения дополнительной информации и подробных инструкций обратитесь [к инструкции](/adguard-vpn-for-linux/setting-up-on-a-router/keenetic/).
+Для получения дополнительной информации обратитесь [к инструкции](/adguard-vpn-for-linux/setting-up-on-a-router/keenetic/).
 :::
 
 Вы можете настроить AdGuard VPN на роутерах Keenetic, начиная с KeeneticOS 3.5. Выполните следующие шаги:
@@ -30,3 +30,8 @@ sidebar_position: 3
 6. Как только соединение будет установлено, переведите переключатель в положение _Включено_. Статус этого соединения будет отображаться на той же странице.
 
 7. Присвойте этому соединению наивысший приоритет. Перетащите созданный профиль VPN-подключения в начало списка.
+
+## Ещё по теме
+
+- [General setup on most routers](/adguard-vpn-for-routers/installation/general-setup/)
+- [What is PSK (Pre-shared key)](/adguard-vpn-for-routers/solving-problems/pre-shared-key/)

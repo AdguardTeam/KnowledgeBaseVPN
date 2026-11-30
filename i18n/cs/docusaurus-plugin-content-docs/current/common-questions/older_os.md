@@ -1,0 +1,62 @@
+---
+title: How to install AdGuard VPN on older OS versions
+sidebar_position: 2
+slug: /general/older_os
+---
+
+If your device runs an older operating system, you may not be able to install the latest version of AdGuard VPN. V takovém případě si můžete pomocí níže uvedených odkazů stáhnout starší, kompatibilní verzi aplikace.
+
+:::note
+
+Starší verze aplikace nemusí obsahovat nejnovější funkce a nemusí již dostávat aktualizace.
+
+:::
+
+## Android
+
+AdGuard VPN for Android and TrustTunnel require **Android 9 or later**.
+
+Pokud má vaše zařízení starší verzi systému Android, můžete si nainstalovat starší verzi aplikace:
+
+- https://agrd.io/android-old-version
+
+## iOS
+
+AdGuard VPN for iOS and TrustTunnel require **iOS 15.4 or later**.
+
+:::note
+
+Apple does not allow installing older app versions manually. If your device runs an older iOS version, AdGuard may not be available for installation.
+
+:::
+
+## macOS
+
+AdGuard VPN for Mac requires **macOS 12 Monterey or later** starting with beta version 2.9.
+
+If your Mac runs an older macOS version, install one of the following versions:
+
+- macOS versions earlier than 10.15
+  https://agrd.io/vpn-macos-10-15
+
+- macOS 10.15–11
+  https://agrd.io/vpn-macos-10-15-11
+
+Download the `.dmg` file and install the app as usual.
+
+## Windows
+
+AdGuard VPN for Windows requires **Windows 8 or later**.
+
+If you’re using an older version of Windows, install the following version:
+
+- Windows 7
+  https://agrd.io/vpn-windows-7
+
+Download the `.exe` file and run the installer.
+
+If possible, we recommend updating your operating system to the latest version supported by your device to ensure the best performance and security.
+
+## Related articles
+
+- [How to use AdGuard VPN in countries with Internet restrictions](/general/vpn-issues/)

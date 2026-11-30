@@ -71,3 +71,8 @@ S podobným problémem se mohou setkat také majitelé telefonů **LG** nebo **S
 - Přejeďte dolů a stiskněte **Duální aplikace**;
 - Odeberte všechny aplikace ze seznamu;
 - Restartujte zařízení.
+
+## Related articles
+
+- [How to protect AdGuard VPN from being disabled by the system](/adguard-vpn-for-android/solving-problems/background-work/)
+- [How to collect and send logs](/adguard-vpn-for-android/solving-problems/logs/)

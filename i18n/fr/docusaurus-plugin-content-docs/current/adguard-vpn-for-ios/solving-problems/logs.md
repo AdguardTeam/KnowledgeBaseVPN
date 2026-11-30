@@ -1,6 +1,6 @@
 ---
 title: Comment collecter et envoyer des journaux
-sidebar_position: 3
+sidebar_position: 6
 ---
 
 Si vous rencontrez des problèmes lors de l'utilisation d'AdGuard VPN pour iOS, vous pouvez nous en informer en envoyant les journaux de l'application.
@@ -13,7 +13,7 @@ By default, AdGuard VPN for iOS uses the *Default* logging level. It collects ba
 
 2. Open AdGuard VPN and tap the Settings ⚙ icon in the lower right corner of the screen. Select *Support*, then tap *Report a bug*.
 
-3. Dans le formulaire ouvert, entrez votre adresse e-mail pour commentaires et décrivez l'erreur trouvée, y compris l'heure à laquelle cette erreur s'est produite. If you can’t reproduce the problem, specify as accurately as possible when it last occurred.
+3. Dans le formulaire ouvert, entrez votre adresse e-mail pour commentaires et décrivez l'erreur trouvée, y compris l'heure à laquelle cette erreur s'est produite. Si vous ne parvenez pas à reproduire le problème, indiquez aussi précisément que possible quand il s'est produit pour la dernière fois.
 
 4. Check the *Send app logs and system info* checkbox. When you send your report, your logs will be attached to it.
 
@@ -21,7 +21,7 @@ By default, AdGuard VPN for iOS uses the *Default* logging level. It collects ba
 
 :::info
 
-Si, pour une raison quelconque, il est plus pratique pour vous de nous envoyer les journaux d'une autre manière, vous pouvez les exporter vous-même. To do this, go to *Settings* → *General* → *Advanced* and tap *Export logs and system info*.
+Si, pour une raison quelconque, il est plus pratique pour vous de nous envoyer les journaux d'une autre manière, vous pouvez les exporter vous-même. Pour ce faire, allez dans *Paramètres* → *Général* → *Avancé* et appuyez sur *Exporter les journaux et les informations système*.
 
 :::
 
@@ -50,3 +50,8 @@ In most cases, the default logging level is sufficient to track possible bugs. H
 Si, pour une raison quelconque, il est plus pratique pour vous de nous envoyer les journaux d'une autre manière, vous pouvez les exporter vous-même. To do this, go to *Settings* → *General* → *Advanced* and tap *Export logs and system info*.
 
 :::
+
+## Related articles
+
+- [Troubleshooting AdGuard VPN connection issues](/adguard-vpn-for-ios/solving-problems/connection-issues/)
+- [Advanced settings](/adguard-vpn-for-ios/features/advanced-settings/)

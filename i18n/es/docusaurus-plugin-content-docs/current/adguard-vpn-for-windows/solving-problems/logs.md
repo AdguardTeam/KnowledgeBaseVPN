@@ -1,19 +1,19 @@
 ---
 title: Cómo recopilar y enviar registros
-sidebar position: 1
+sidebar_position: 4
 ---
 
 If you encounter any problems while using AdGuard VPN for Windows, you can inform us about it. We would appreciate it if you also send application logs, as they help us resolve issues much quicker.
 
 ## Standard logs
 
-By default, AdGuard VPN for Windows uses the standard logging level, which is the basic collection of data about running processes of the app. To send these logs, follow the next steps:
+By default, AdGuard VPN for Windows uses the standard logging level, which is the basic collection of data about running processes of the app. Para enviar estos registros, siga los siguientes pasos:
 
-1. Open AdGuard VPN for Windows and, if possible, repeat the actions that led to the error. Note the exact time when this error occurred.
+1. Abra AdGuard VPN para Windows y, si es posible, repita las acciones que provocaron el error. Tenga en cuenta la hora exacta en que se produjo este error.
 
 1. Click **Support** (in the menu above) → **Report a bug**.
 
-1. In the opened form, enter your email address for feedback and describe the error found, including the time when this error occurred. If you can’t reproduce the problem, specify as accurately as possible when it last occurred.
+1. En el formulario abierto, introduz tu dirección de correo electrónico para recibir comentarios y describe el error encontrado, incluyendo la hora en que se produjo. If you can’t reproduce the problem, specify as accurately as possible when it last occurred.
 
 1. There is a check mark next to the **Send detailed system info**, which means that when you send a report, you also send logs.
 
@@ -82,3 +82,8 @@ If you encounter any problems while trying to export logs, there is an alternati
 1. Send it to our support team
 
 :::
+
+## Related articles
+
+- [Troubleshooting AdGuard VPN connection issues](/adguard-vpn-for-windows/solving-problems/connection-issues/)
+- [Advanced settings](/adguard-vpn-for-windows/features/advanced-settings/)

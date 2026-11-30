@@ -71,3 +71,8 @@ sidebar_position: 4
 - Прокрутите вниз, а затем нажмите **Dual App**;
 - Удалите все приложения из списка;
 - Перезагрузите устройство.
+
+## Ещё по теме
+
+- [Как настроить фоновую работу AdGuard VPN](/adguard-vpn-for-android/solving-problems/background-work/)
+- [Как собирать и отправлять логи](/adguard-vpn-for-android/solving-problems/logs/)

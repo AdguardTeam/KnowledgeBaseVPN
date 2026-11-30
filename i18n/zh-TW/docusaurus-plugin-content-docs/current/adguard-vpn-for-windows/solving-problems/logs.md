@@ -1,6 +1,6 @@
 ---
 title: How to collect and send logs
-sidebar position: 1
+sidebar_position: 4
 ---
 
 If you encounter any problems while using AdGuard VPN for Windows, you can inform us about it. We would appreciate it if you also send application logs, as they help us resolve issues much quicker.
@@ -9,11 +9,11 @@ If you encounter any problems while using AdGuard VPN for Windows, you can infor
 
 By default, AdGuard VPN for Windows uses the standard logging level, which is the basic collection of data about running processes of the app. To send these logs, follow the next steps:
 
-1. Open AdGuard VPN for Windows and, if possible, repeat the actions that led to the error. Note the exact time when this error occurred.
+1. Open AdGuard VPN for Windows and, if possible, repeat the actions that led to the error. 請記下此錯誤發生的確切時間。
 
 1. Click **Support** (in the menu above) → **Report a bug**.
 
-1. In the opened form, enter your email address for feedback and describe the error found, including the time when this error occurred. If you can’t reproduce the problem, specify as accurately as possible when it last occurred.
+1. 在開啟的表單中，輸入您的回饋電子郵件地址並描述發現的錯誤，包括發生此錯誤的時間。如果您無法重現問題，請盡可能準確地指定上次發生問題的時間。
 
 1. There is a check mark next to the **Send detailed system info**, which means that when you send a report, you also send logs.
 
@@ -67,7 +67,7 @@ Sometimes our support team might ask you to send them trace logs. To do this, yo
 
 Don’t worry if your log file is large. We need to know as many details as possible in order to fix your problem.
 
-:::note
+:::備註
 
 If you encounter any problems while trying to export logs, there is an alternative way. Please follow these steps:
 
@@ -82,3 +82,8 @@ If you encounter any problems while trying to export logs, there is an alternati
 1. Send it to our support team
 
 :::
+
+## Related articles
+
+- [Troubleshooting AdGuard VPN connection issues](/adguard-vpn-for-windows/solving-problems/connection-issues/)
+- [Advanced settings](/adguard-vpn-for-windows/features/advanced-settings/)
