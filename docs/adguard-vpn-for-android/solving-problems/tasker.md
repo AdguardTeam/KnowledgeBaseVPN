@@ -102,7 +102,7 @@ To create a task in Tasker that connects AdGuard VPN to Frankfurt:
 
 1. Tap the back button to save the action.
 
-![Intent fields](https://cdn.adguard-vpn.com/content/kb/vpn/android/tasker-send-intent.png)
+![Intent fields *mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/tasker-send-intent.png)
 
 Once saved, link the task to any Tasker profile or trigger, such as launching an app, joining a Wi-Fi network, or reaching a specific time.
 
