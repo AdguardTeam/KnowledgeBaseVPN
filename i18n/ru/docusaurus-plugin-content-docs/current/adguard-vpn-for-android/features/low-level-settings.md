@@ -82,4 +82,4 @@ VPN-туннелирование для диапазонов IPv6, перечи�
 ## Ещё по теме
 
 - [Advanced settings](/adguard-vpn-for-android/features/advanced-settings/)
-- [What type of encryption is used in AdGuard VPN](/general/adguard-vpn-encryption/)
+- [Какое шифрование используется в AdGuard VPN](/general/adguard-vpn-encryption/)

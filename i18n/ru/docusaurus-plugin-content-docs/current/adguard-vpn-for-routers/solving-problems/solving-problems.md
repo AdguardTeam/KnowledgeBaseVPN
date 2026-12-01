@@ -9,7 +9,7 @@ sidebar_position: 1
 
 :::
 
-Here are some problems you may encounter and workarounds, guides, and instructions you may need.
+Вот некоторые проблемы, с которыми вы можете столкнуться, а также обходные пути и инструкции, которые вам могут понадобиться.
 
 - [Проблемы с подключением по IKEv2](/adguard-vpn-for-routers/solving-problems/connection-issue/)
-- [What is PSK (Pre-shared key)](/adguard-vpn-for-routers/solving-problems/pre-shared-key/)
+- [Что такое PSK (предварительно согласованный ключ)](/adguard-vpn-for-routers/solving-problems/pre-shared-key/)

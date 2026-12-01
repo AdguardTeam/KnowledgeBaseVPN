@@ -21,6 +21,6 @@ These articles explain the features available in AdGuard VPN browser extension. 
 
     Keep track of how much data passes through your VPN connection.
 
-- [General settings](/adguard-vpn-browser-extension/features/general-settings/)
+- [Основные настройки](/adguard-vpn-browser-extension/features/general-settings/)
 
     Change the theme and language, enable AdGuard VPN in the browser context menu, and allow sending crash reports.

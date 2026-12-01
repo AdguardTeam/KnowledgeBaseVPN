@@ -27,7 +27,7 @@ The _Quick connect_ setting defines which location the extension connects to whe
 
 By default, the _AdGuard DNS Non-filtering_ server is selected to ensure privacy without interfering with website content. If you want additional protection, you can choose a DNS server that blocks ads, trackers, or malicious domains, or enables parental control. Краткие описания DNS-серверов помогут вам сориентироваться и принять решение.
 
-Learn more about [DNS servers from various providers](https://adguard-dns.io/kb/general/dns-providers/).
+Подробнее о [DNS-серверах разных провайдеров](https://adguard-dns.io/kb/general/dns-providers/).
 
 ## Block WebRTC
 

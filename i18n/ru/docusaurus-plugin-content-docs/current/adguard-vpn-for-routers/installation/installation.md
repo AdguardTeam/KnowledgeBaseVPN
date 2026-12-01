@@ -9,12 +9,12 @@ AdGuard VPN можно настроить на роутере двумя спо�
 
 - [Общая настройка на большинстве роутеров](/adguard-vpn-for-routers/installation/general-setup/)
 
-  Create a VPN connection on any router that supports IPsec in its _VPN Client_ settings.
+  Создайте VPN-подключение на любом роутере, где в настройках _VPN-клиента_ поддерживается IPsec.
 
-- [Installation on MikroTik routers](/adguard-vpn-for-routers/installation/mikrotik/)
+- [Установка на роутеры MikroTik](/adguard-vpn-for-routers/installation/mikrotik/)
 
-  Configure an IKEv2/IPsec VPN client on your MikroTik router using the terminal.
+  Настройте VPN-клиент IKEv2/IPsec на роутере MikroTik через терминал.
 
-- [Installation on Keenetic routers](/adguard-vpn-for-routers/installation/keenetic/)
+- [Установка на роутеры Keenetic](/adguard-vpn-for-routers/installation/keenetic/)
 
-  Set up AdGuard VPN on a Keenetic router running KeeneticOS 3.5 or later.
+  Настройте AdGuard VPN на роутере Keenetic с KeeneticOS 3.5 или новее.

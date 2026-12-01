@@ -13,7 +13,7 @@ AdGuard VPN browser extension is available for Chrome, Firefox, Opera, and Edge.
 
 :::note
 
-Вы можете использовать Браузерное расширение AdGuard VPN только после авторизации. Войдите в аккаунт AdGuard с помощью Google, Facebook или Apple. В последнем случае убедитесь, что ваш аккаунт привязан к тому же адресу, что и аккаунт AdGuard. If you have an [AdGuard VPN subscription](/general/subscription), it will be activated automatically in AdGuard VPN Browser Extension. У вас нет аккаунта AdGuard? [Create it here](https://auth.adguardaccount.com/registration.html).
+Вы можете использовать Браузерное расширение AdGuard VPN только после авторизации. Войдите в аккаунт AdGuard с помощью Google, Facebook или Apple. В последнем случае убедитесь, что ваш аккаунт привязан к тому же адресу, что и аккаунт AdGuard. Если у вас есть [подписка AdGuard VPN](/general/subscription), она автоматически активируется в Браузерном расширении AdGuard VPN. У вас нет аккаунта AdGuard? [Create it here](https://auth.adguardaccount.com/registration.html).
 
 :::
 
@@ -46,7 +46,7 @@ The _Stats_ section is a simple way to keep track of how much data passes throug
 
 In _General settings_, you can change the theme and language, enable AdGuard VPN in the browser context menu, and allow sending crash reports.
 
-- [General settings](/adguard-vpn-browser-extension/features/general-settings/)
+- [Основные настройки](/adguard-vpn-browser-extension/features/general-settings/)
 
 ## Решение проблем
 

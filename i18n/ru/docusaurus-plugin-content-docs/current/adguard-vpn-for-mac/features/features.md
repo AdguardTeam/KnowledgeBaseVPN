@@ -3,24 +3,24 @@ title: Функции
 sidebar_position: 1
 ---
 
-These articles explain the features available in AdGuard VPN for Mac. Choose the topic you want to learn more about.
+В этих статьях описаны функции AdGuard VPN для Mac. Выберите тему, о которой хотите узнать больше.
 
-- [Exclusions](/adguard-vpn-for-mac/features/exclusions/)
+- [Исключения](/adguard-vpn-for-mac/features/exclusions/)
 
-    Manage the VPN connection for specific websites and apps, add services from popular lists, and import or export exclusion lists.
+    Управляйте VPN-подключением для отдельных сайтов и приложений, добавляйте сервисы из популярных списков, импортируйте и экспортируйте списки исключений.
 
-- [Saved locations](/adguard-vpn-for-mac/features/saved-locations/)
+- [Сохранённые локации](/adguard-vpn-for-mac/features/saved-locations/)
 
-    Save the server locations you use often and find them quickly in the _Saved_ tab.
+    Сохраняйте любимые локации серверов и находите их на вкладке _Сохранённые_.
 
-- [Statistics](/adguard-vpn-for-mac/features/statistics/)
+- [Статистика](/adguard-vpn-for-mac/features/statistics/)
 
-    See detailed information about traffic consumed by location and app.
+    Смотрите подробные данные о потраченном трафике по локациям и приложениям.
 
-- [App settings](/adguard-vpn-for-mac/features/app-settings/)
+- [Настройки приложения](/adguard-vpn-for-mac/features/app-settings/)
 
-    Enable Kill Switch, auto-update, launch at login, and auto-connect, change the theme, and configure DNS servers.
+    Включите Kill Switch, автообновление, запуск при входе в систему и автоподключение, смените тему и настройте DNS-серверы.
 
-- [Advanced settings](/adguard-vpn-for-mac/features/advanced-settings/)
+- [Расширенные настройки](/adguard-vpn-for-mac/features/advanced-settings/)
 
-    Learn about logging level, hiding the menu bar icon, the VPN protocol, and the IPv6 interface.
+    Узнайте об уровне логирования, скрытии иконки в строке меню, протоколе VPN и IPv6-интерфейсе.

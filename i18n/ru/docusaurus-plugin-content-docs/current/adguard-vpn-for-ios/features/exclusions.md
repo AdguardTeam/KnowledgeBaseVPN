@@ -74,5 +74,5 @@ After two successful VPN connections in _General_ mode, a dialog appears on the 
 
 ## Ещё по теме
 
-- [VPN modes and Exclusion lists](/general/vpn-modes-exclusions/)
+- [Режимы VPN и списки исключений](/general/vpn-modes-exclusions/)
 - [Routing WhatsApp and Discord traffic in Selective mode](/general/selective-mode-filtering-issues/)

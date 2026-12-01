@@ -5,7 +5,7 @@ sidebar_position: 4
 
 ## Системные требования
 
-**Operating system version**: macOS 12 Monterey or higher
+**ОС**: macOS 12 Monterey или более поздней версии
 
 **Объём оперативной памяти**: от 2 Гб
 
@@ -39,11 +39,11 @@ AdGuard VPN для Mac установлен!
 
 ### Установка на старые версии macOS
 
-AdGuard VPN for Mac requires macOS 12 Monterey or later. If you’re using macOS 10.15 Catalina, you can still [download and install an older, compatible version](https://agrd.io/adguard_vpn_for_macoscatalina) of the app.
+Начиная с версии 2.6 AdGuard VPN для Mac больше не поддерживает версии macOS старше Big Sur. Если вы используете macOS 10.15 Catalina, вы по-прежнему можете [скачать и установить более старую, совместимую версию](https://agrd.io/adguard_vpn_for_macoscatalina) приложения.
 
-## Sign in to AdGuard VPN for Mac
+## Вход в AdGuard VPN для Mac
 
-To use AdGuard VPN for Mac, you need to log into your [AdGuard account](https://adguardaccount.com/). You can sign in with your AdGuard account credentials or with an external account: Apple, Google, or Facebook. If you use an external account, make sure it is bound to the same email address as your AdGuard account. If there is a suitable subscription in your AdGuard account, it will be activated automatically in the desktop app.
+Чтобы пользоваться AdGuard VPN для Mac, войдите в [личный кабинет AdGuard](https://adguardaccount.com/). Войти можно по данным аккаунта AdGuard или через внешний аккаунт: Apple, Google или Facebook. Если вы используете внешний аккаунт, убедитесь, что он привязан к тому же адресу почты, что и аккаунт AdGuard. Если в аккаунте AdGuard есть подходящая подписка, она автоматически активируется в приложении.
 
 Все ещё нет AdGuard аккаунта? Создайте его [здесь](https://auth.adguardaccount.com/registration.html).
 
@@ -61,9 +61,9 @@ To use AdGuard VPN for Mac, you need to log into your [AdGuard account](https://
 
 :::note
 
-Even if you delete AdGuard VPN, macOS remembers your sign-in details. If you reinstall the app, you will automatically stay logged in.
+Даже если вы удалите AdGuard VPN, macOS запомнит данные для входа. Если вы переустановите приложение, вы автоматически останетесь в аккаунте.
 
-If you are selling or giving away your Mac, or simply want to remove your account completely, log out of the app before moving it to *Trash*, or follow the [advanced uninstallation](#advanced-uninstallation) steps below.
+Если вы продаёте или отдаёте свой Mac или просто хотите полностью удалить аккаунт, выйдите из приложения, прежде чем переместить его в *Корзину*, или выполните шаги из раздела [Продвинутое удаление](#advanced-uninstallation) ниже.
 
 :::
 
@@ -80,9 +80,9 @@ If you are selling or giving away your Mac, or simply want to remove your accoun
 
 AdGuard VPN полностью удалён с вашего Mac.
 
-You can learn more about AdGuard VPN for Mac in [this article](/adguard-vpn-for-mac/).
+[Подробнее об AdGuard VPN для Mac](/adguard-vpn-for-mac/).
 
 ## Ещё по теме
 
-- [Mac App Store vs standalone version](/adguard-vpn-for-mac/versions/)
-- [How to install AdGuard VPN on older OS versions](/general/older_os/)
+- [Версия из Mac App Store и отдельная версия](/adguard-vpn-for-mac/versions/)
+- [Как установить AdGuard VPN на старые версии ОС](/general/older_os/)

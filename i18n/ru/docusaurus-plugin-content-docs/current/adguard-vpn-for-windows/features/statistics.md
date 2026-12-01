@@ -1,9 +1,9 @@
 ---
-title: Statistics
+title: Статистика
 sidebar_position: 4
 ---
 
-![Statistics screen \*border](https://cdn.adguardvpn.com/content/kb/vpn/windows/statistics_en.png)
+![Экран статистики \*border](https://cdn.adguardvpn.com/content/kb/vpn/windows/statistics_en.png)
 
 На экране статистики отображается подробная информация об использовании данных с разделением по локациям и приложениям. Там же видны локации и приложения, которыми вы пользуетесь чаще всего. Вы можете посмотреть статистику за разные периоды времени: за день, месяц или за всё время использования AdGuard VPN для Windows.
 
@@ -11,4 +11,4 @@ sidebar_position: 4
 
 ## Ещё по теме
 
-- [Benefits of AdGuard VPN Unlimited](/general/free-vs-unlimited/)
+- [Преимущества AdGuard VPN Unlimited](/general/free-vs-unlimited/)

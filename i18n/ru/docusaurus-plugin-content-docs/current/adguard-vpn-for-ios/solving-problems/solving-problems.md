@@ -7,14 +7,14 @@ sidebar_position: 1
 
 This article covers the AdGuard VPN mobile app for iOS.
 
-[Download AdGuard VPN for iOS](https://adguard-vpn.com/welcome.html)
+[Скачать AdGuard VPN для iOS](https://adguard-vpn.com/welcome.html)
 
 :::
 
-Here are some problems you may encounter and workarounds, guides, and instructions you may need.
+Вот некоторые проблемы, с которыми вы можете столкнуться, а также обходные пути и инструкции, которые вам могут понадобиться.
 
 - [AdGuard VPN удалили из App Store](/adguard-vpn-for-ios/solving-problems/app-store/)
-- [Troubleshooting AdGuard VPN connection issues](/adguard-vpn-for-ios/solving-problems/connection-issues/)
-- [Issues with subscriptions purchased via the App Store](/adguard-vpn-for-ios/solving-problems/access-issues/)
-- [How to use Hide My Email](/adguard-vpn-for-ios/solving-problems/hide-my-email/)
-- [How to collect and send logs](/adguard-vpn-for-ios/solving-problems/logs/)
+- [Решение проблем с подключением AdGuard VPN](/adguard-vpn-for-ios/solving-problems/connection-issues/)
+- [Проблемы с подписками, купленными через App Store](/adguard-vpn-for-ios/solving-problems/access-issues/)
+- [Как пользоваться Hide My Email](/adguard-vpn-for-ios/solving-problems/hide-my-email/)
+- [Как собрать и отправить логи](/adguard-vpn-for-ios/solving-problems/logs/)
