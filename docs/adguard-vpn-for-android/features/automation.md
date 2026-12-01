@@ -84,7 +84,7 @@ When specifying a city, keep in mind the following rules:
 
    Localized names fall under the same rule: the name must match what the app displays in the current interface language. With a Polish interface the location appears as `Warszawa`, so passing `city:Warsaw` fails with *No location found for this city* — use `city:Warszawa`.
 
-1. **Virtual locations**: For virtual locations, specify only the city name without the “*(Virtual)*” tag. For example, if the list displays `Mumbai (Virtual)`, use `city:Mumbai`.
+1. **Virtual locations**: For virtual locations, specify only the city name without the`(Virtual)` tag. For example, if the list displays `Mumbai (Virtual)`, use `city:Mumbai`.
 1. **Location priority**: If a city has both a standard and a virtual location, the standard location is selected. If multiple locations match the name, AdGuard VPN selects the server with the lowest ping.
 1. **Subscription level**: Attempting to connect to a premium location with a free account will fail and display an error toast message.
 
