@@ -10,7 +10,7 @@ This article applies to AdGuard VPN for Android v2.18 or later. The automation f
 
 Many people choose Android because they like customizing settings and want complete control over their devices. If you prefer not to toggle your VPN manually throughout the day, you can automate AdGuard VPN using third-party automation apps such as [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm), [MacroDroid](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid), [Automate](https://play.google.com/store/apps/details?id=com.llamalab.automate), and similar tools.
 
-The *Automation* feature enables AdGuard VPN to receive and execute control commands (called “intents.”) By configuring tasks and profiles in your automation app, you can have AdGuard VPN adapt automatically to your daily routines — for example, connecting when you launch specific apps or join untrusted public Wi-Fi networks, switching locations based on a schedule, or disconnecting when you arrive home.
+The *Automation* feature enables AdGuard VPN to receive and execute control commands (called “intents”). By configuring tasks and profiles in your automation app, you can have AdGuard VPN adapt automatically to your daily routines — for example, connecting when you launch specific apps or join untrusted public Wi-Fi networks, switching locations based on a schedule, or disconnecting when you arrive home.
 
 ![Automation *mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/advanced.png)
 
