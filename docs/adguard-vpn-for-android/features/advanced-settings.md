@@ -11,7 +11,7 @@ The *Advanced* section is a set of settings that are not as commonly used.
 
 *Automation* allows third-party task automation apps (such as Tasker, MacroDroid, or Automate) to manage AdGuard VPN using Android intents. By default, automation is disabled. You can turn it on directly on the *Advanced* screen or on the *Automation* screen itself.
 
-![Automation *mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/automation_en.png)
+![Automation *mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/automation.png)
 
 To prevent unauthorized control by other apps, all incoming commands require an automation password. The app automatically generates a random password upon installation, which you can change to a custom one (at least 4 characters) by tapping *Password*. The copy icon next to the field copies the formatted parameter string (`password:<your_password>`) directly to your clipboard.
 
