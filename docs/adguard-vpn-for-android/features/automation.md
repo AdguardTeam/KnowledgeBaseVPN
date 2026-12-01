@@ -12,6 +12,8 @@ Many people choose Android because they like customizing settings and want compl
 
 The *Automation* feature enables AdGuard VPN to receive and execute control commands (called “intents.”) By configuring tasks and profiles in your automation app, you can have AdGuard VPN adapt automatically to your daily routines — for example, connecting when you launch specific apps or join untrusted public Wi-Fi networks, switching locations based on a schedule, or disconnecting when you arrive home.
 
+![Automation *mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/advanced.png)
+
 ## Prerequisites
 
 Before setting up automation rules, ensure the following requirements are met:
@@ -24,7 +26,7 @@ Before setting up automation rules, ensure the following requirements are met:
 
 By default, automation is disabled, and AdGuard VPN silently ignores all incoming commands. To enable the feature, open AdGuard VPN and go to *Settings* → *General* → *Advanced* → *Automation*. You can turn on the feature directly on the *Advanced* settings screen or by using the toggle on the *Automation* screen.
 
-![Automation toggle *mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/automation_en.png)
+![Automation toggle *mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/automation.png)
 
 To prevent third-party apps from controlling your VPN without your knowledge, all commands are secured with a password. When you first install the app, AdGuard VPN generates a random 8-character password consisting of Latin letters and digits. The password is displayed in plain text on the *Automation* screen.
 

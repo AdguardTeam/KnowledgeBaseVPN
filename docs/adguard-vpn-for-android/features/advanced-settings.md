@@ -5,7 +5,7 @@ sidebar_position: 5
 
 To open *Advanced settings*, tap the gear icon in the bottom right corner of the screen and select *Advanced*.
 
-![Advanced *mobile_border](https://cdn.adtidy.org/blog/new/mbc4icryptoon.png)
+![Advanced settings *mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/advanced.png)
 
 The *Advanced* section is a set of settings that are not as commonly used.
 
