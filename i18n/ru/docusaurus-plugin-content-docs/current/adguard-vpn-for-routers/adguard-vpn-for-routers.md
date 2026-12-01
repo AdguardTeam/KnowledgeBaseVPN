@@ -5,7 +5,7 @@ sidebar_position: 1
 
 :::info
 
-This article covers setting up AdGuard VPN on a router.
+В этой статье рассказывается, как настроить AdGuard VPN на роутере.
 
 :::
 
@@ -13,21 +13,21 @@ This article covers setting up AdGuard VPN on a router.
 
 :::note
 
-Эта опция доступна только в том случае, если у вас есть подписка на AdGuard VPN и ваш роутер поддерживает IPsec в настройках _VPN-клиента_ (**не** _VPN-сервера_). If IPsec is not listed in the _VPN Client_ settings, you can try setting up [AdGuard VPN for Linux](/adguard-vpn-for-linux/installation-and-setup/setting-up-on-a-router/). Это решение использует [TrustTunnel](https://trusttunnel.org/) — протокол с открытым исходным кодом, разработанный AdGuard VPN, — и совместимо с роутерами Keenetic, OpenWRT и Asuswrt-Merlin.
+Эта опция доступна только в том случае, если у вас есть подписка на AdGuard VPN и ваш роутер поддерживает IPsec в настройках _VPN-клиента_ (**не** _VPN-сервера_). Если в настройках _VPN-клиента_ нет IPsec, попробуйте настроить [AdGuard VPN для Linux](/adguard-vpn-for-linux/installation-and-setup/setting-up-on-a-router/). Это решение использует [TrustTunnel](https://trusttunnel.org/) — протокол с открытым исходным кодом, разработанный AdGuard VPN, — и совместимо с роутерами Keenetic, OpenWRT и Asuswrt-Merlin.
 
 :::
 
 ## Установка
 
-AdGuard VPN can be set up on most routers that support IPsec in the _VPN Client_ settings. We also have step-by-step guides for MikroTik, Keenetic, and Asuswrt-Merlin routers.
+AdGuard VPN можно настроить на большинстве роутеров, где в настройках _VPN-клиента_ поддерживается IPsec. Есть также пошаговые руководства для роутеров MikroTik, Keenetic и Asuswrt-Merlin.
 
-- [General setup on most routers](/adguard-vpn-for-routers/installation/general-setup/)
-- [Installation on MikroTik routers](/adguard-vpn-for-routers/installation/mikrotik/)
-- [Installation on Keenetic routers](/adguard-vpn-for-routers/installation/keenetic/)
-- [Installation on Asuswrt-Merlin routers](/adguard-vpn-for-linux/installation-and-setup/setting-up-on-a-router/asuswrt-merlin/)
+- [Общая настройка на большинстве роутеров](/adguard-vpn-for-routers/installation/general-setup/)
+- [Установка на роутеры MikroTik](/adguard-vpn-for-routers/installation/mikrotik/)
+- [Установка на роутеры Keenetic](/adguard-vpn-for-routers/installation/keenetic/)
+- [Установка на роутеры Asuswrt-Merlin](/adguard-vpn-for-linux/installation-and-setup/setting-up-on-a-router/asuswrt-merlin/)
 
 ## Решение проблем
 
-Known issues and possible solutions, including connection problems with IKEv2 and questions about the pre-shared key.
+Известные проблемы и возможные решения, включая проблемы с подключением по IKEv2 и вопросы о предварительно согласованном ключе.
 
-- [Solving problems](/adguard-vpn-for-routers/solving-problems/)
+- [Решение проблем](/adguard-vpn-for-routers/solving-problems/)

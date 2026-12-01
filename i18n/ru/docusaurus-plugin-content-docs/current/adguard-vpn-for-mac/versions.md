@@ -1,9 +1,9 @@
 ---
-title: Mac App Store vs standalone version
+title: Версия из Mac App Store и отдельная версия
 sidebar_position: 3
 ---
 
-## AdGuard VPN для Mac: версия из Mac App Store и автономная версия
+## AdGuard VPN для Mac: версия из Mac App Store и отдельная версия
 
 AdGuard VPN для Mac можно скачать из двух источников: с нашего [официального сайта](https://adguard-vpn.com/welcome.html) и из [Mac App Store](https://www.apple.com/ca/osx/apps/app-store/). Хотя обе эти версии обеспечивают эффективную защиту конфиденциальности, некоторые их функции могут различаться из-за политики Apple в отношении приложений, распространяемых через Mac App Store. Ниже мы выделим и объясним основные различия.
 
@@ -46,5 +46,5 @@ AdGuard VPN для Mac можно скачать из двух источник�
 
 ## Ещё по теме
 
-- [Installation and removal](/adguard-vpn-for-mac/installation/)
-- [Benefits of AdGuard VPN Unlimited](/general/free-vs-unlimited/)
+- [Установка и удаление](/adguard-vpn-for-mac/installation/)
+- [Преимущества AdGuard VPN Unlimited](/general/free-vs-unlimited/)

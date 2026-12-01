@@ -31,7 +31,7 @@ sidebar_position: 2
 
     ![Сгенерировать учётные данные \*mobile_border](https://cdn.adguardvpn.com/content/kb/vpn/general/configure_router.png)
 
-## Set up a VPN connection
+## Настроить VPN-соединение
 
 Большинство современных роутеров, поддерживающих IKEv2/IPSec, можно настроить для работы с AdGuard VPN всего за несколько шагов. Подготовив учётные данные, следуйте этой общей инструкции по созданию VPN-подключения на роутере.
 
@@ -69,9 +69,9 @@ sidebar_position: 2
 
 ### ASUS
 
-Роутеры ASUS не поддерживают IKEv2/IPsec, поэтому вы не сможете настроить их с помощью общего метода, описанного выше. Однако роутеры с пользовательской прошивкой Asuswrt-Merlin могут устанавливать **AdGuard VPN CLI**, что делает метод установки через CLI полностью поддерживаемым. See [how to set up AdGuard VPN for Linux on an Asuswrt-Merlin router](/adguard-vpn-for-linux/installation-and-setup/setting-up-on-a-router/asuswrt-merlin/).
+Роутеры ASUS не поддерживают IKEv2/IPsec, поэтому вы не сможете настроить их с помощью общего метода, описанного выше. Однако роутеры с пользовательской прошивкой Asuswrt-Merlin могут устанавливать **AdGuard VPN CLI**, что делает метод установки через CLI полностью поддерживаемым. [Как настроить AdGuard VPN для Linux на роутере Asuswrt-Merlin](/adguard-vpn-for-linux/installation-and-setup/setting-up-on-a-router/asuswrt-merlin/).
 
 ## Ещё по теме
 
-- [What is PSK (Pre-shared key)](/adguard-vpn-for-routers/solving-problems/pre-shared-key/)
-- [Connection issues with IKEv2](/adguard-vpn-for-routers/solving-problems/connection-issue/)
+- [Что такое PSK (предварительно согласованный ключ)](/adguard-vpn-for-routers/solving-problems/pre-shared-key/)
+- [Проблемы с подключением по IKEv2](/adguard-vpn-for-routers/solving-problems/connection-issue/)

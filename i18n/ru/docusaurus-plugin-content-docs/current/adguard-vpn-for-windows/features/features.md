@@ -3,24 +3,24 @@ title: Функции
 sidebar_position: 1
 ---
 
-These articles explain the features available in AdGuard VPN for Windows. Choose the topic you want to learn more about.
+В этих статьях описаны функции AdGuard VPN для Windows. Выберите тему, о которой хотите узнать больше.
 
-- [Exclusions](/adguard-vpn-for-windows/features/exclusions/)
+- [Исключения](/adguard-vpn-for-windows/features/exclusions/)
 
-    Manage the VPN connection for specific websites and apps, import or export exclusion lists, and exclude subnets.
+    Управляйте VPN-подключением для отдельных сайтов и приложений, импортируйте и экспортируйте списки исключений и исключайте подсети.
 
-- [Saved locations](/adguard-vpn-for-windows/features/saved-locations/)
+- [Сохранённые локации](/adguard-vpn-for-windows/features/saved-locations/)
 
-    Save the server locations you use often and find them quickly in the _Saved_ tab.
+    Сохраняйте любимые локации серверов и находите их на вкладке _Сохранённые_.
 
-- [Statistics](/adguard-vpn-for-windows/features/statistics/)
+- [Статистика](/adguard-vpn-for-windows/features/statistics/)
 
-    See detailed information about your data usage by location and app.
+    Смотрите подробные данные о потраченном трафике по локациям и приложениям.
 
-- [App settings](/adguard-vpn-for-windows/features/app-settings/)
+- [Настройки приложения](/adguard-vpn-for-windows/features/app-settings/)
 
-    Set the app language, enable Kill Switch, auto-update, launch at startup, auto-connect, and configure DNS servers.
+    Выберите язык приложения, включите Kill Switch, автообновление, запуск при старте и автоподключение, настройте DNS-серверы.
 
-- [Advanced settings](/adguard-vpn-for-windows/features/advanced-settings/)
+- [Расширенные настройки](/adguard-vpn-for-windows/features/advanced-settings/)
 
-    Learn about operating modes, logging level, post-quantum cryptography, the VPN protocol, WinTun, and IPv6.
+    Узнайте о режимах работы, уровне логирования, постквантовой криптографии, протоколе VPN, WinTun и IPv6.

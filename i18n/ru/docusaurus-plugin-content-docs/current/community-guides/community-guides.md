@@ -1,22 +1,22 @@
 ---
-title: Community guides
+title: Инструкции
 sidebar_position: 1
 ---
 
-These guides explain how to take part in the AdGuard VPN community: join beta and nightly testing, contribute to the Knowledge Base, report bugs, and take screenshots when the support team asks for them.
+Эти руководства рассказывают, как участвовать в жизни сообщества AdGuard VPN: присоединиться к бета- и nightly-тестированию, помочь Базе знаний, сообщить об ошибке и сделать скриншоты, если об этом попросит поддержка.
 
-- [How to join beta and nightly testing](/community-guides/beta-testing/)
+- [Как присоединиться к бета- и nightly-тестированию](/community-guides/beta-testing/)
 
-    Become a beta or nightly tester and get early access to new features.
+    Станьте бета- или nightly-тестировщиком и получите ранний доступ к новым функциям.
 
-- [How to contribute to the Knowledge Base](/community-guides/contribute/)
+- [Как внести свой вклад в базу знаний](/community-guides/contribute/)
 
-    Suggest edits, write new articles, and help translate the Knowledge Base.
+    Предлагайте правки, пишите новые статьи и помогайте переводить Базу знаний.
 
-- [How to report a bug](/community-guides/report-a-bug/)
+- [Как сообщить об ошибке](/community-guides/report-a-bug/)
 
-    Let the developers know about a bug or share a feature suggestion.
+    Расскажите разработчикам об ошибке или поделитесь идеей новой функции.
 
-- [How to take a screenshot](/community-guides/take-screenshot/)
+- [Как сделать скриншот](/community-guides/take-screenshot/)
 
-    Learn how to take screenshots on different platforms.
+    Узнайте, как делать скриншоты на разных платформах.

@@ -25,4 +25,4 @@ The _Stats_ section is available to users with an AdGuard VPN subscription.
 
 ## Ещё по теме
 
-- [Benefits of AdGuard VPN Unlimited](/general/free-vs-unlimited/)
+- [Преимущества AdGuard VPN Unlimited](/general/free-vs-unlimited/)

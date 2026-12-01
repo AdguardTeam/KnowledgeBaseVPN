@@ -38,4 +38,4 @@ _Автоматизация_ — функция приложения «Кома�
 
 ## Ещё по теме
 
-- [Shortcuts](/adguard-vpn-for-ios/features/shortcuts/)
+- [Быстрые команды](/adguard-vpn-for-ios/features/shortcuts/)

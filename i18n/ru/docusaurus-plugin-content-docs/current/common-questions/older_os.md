@@ -1,5 +1,5 @@
 ---
-title: How to install AdGuard VPN on older OS versions
+title: Как установить AdGuard VPN на старые версии ОС
 sidebar_position: 2
 slug: /general/older_os
 ---
