@@ -32,7 +32,7 @@ Apple does not allow installing older app versions manually. If your device runs
 
 ## macOS
 
-AdGuard VPN for Mac requires **macOS 12 Monterey or later** starting with beta version 2.9.
+AdGuard VPN for Mac requires **macOS 13 Ventura or later** starting with beta version 2.11.
 
 If your Mac runs an older macOS version, install one of the following versions:
 
