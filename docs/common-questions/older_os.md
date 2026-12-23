@@ -42,6 +42,9 @@ https://agrd.io/vpn-macos-10-15
 - macOS 10.15–11
 https://agrd.io/vpn-macos-10-15-11
 
+- macOS 12
+https://agrd.io/vpn-macos-12
+
 Download the `.dmg` file and install the app as usual.
 
 ## Windows
