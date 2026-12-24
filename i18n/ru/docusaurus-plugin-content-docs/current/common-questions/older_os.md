@@ -1,5 +1,5 @@
 ---
-title: How to install AdGuard VPN on older OS versions
+title: Как установить AdGuard VPN на старые версии ОС
 sidebar_position: 2
 slug: /general/older_os
 ---
@@ -32,15 +32,18 @@ Apple не разрешает устанавливать старые верси
 
 ## macOS
 
-Начиная с бета-версии 2.9б, для работы AdGuard VPN для Mac требуется **macOS 12 Monterey или более поздняя версия**.
+AdGuard VPN for Mac requires **macOS 13 Ventura or later** starting with beta version 2.11.
 
 Если на вашем Mac установлена старая версия macOS, установите одну из следующих версий AdGuard VPN:
 
 - Для macOS ниже 10.15
-  https://agrd.io/vpn-macos-10-15
+https://agrd.io/vpn-macos-10-15
 
 - Для macOS 10.15–11
-  https://agrd.io/vpn-macos-10-15-11
+https://agrd.io/vpn-macos-10-15-11
+
+- macOS 12
+https://agrd.io/vpn-macos-12
 
 Скачайте файл `.dmg` и установите приложение.
 
@@ -51,7 +54,7 @@ Apple не разрешает устанавливать старые верси
 Если вы используете старую версию Windows, установите следующую версию AdGuard VPN:
 
 - Для Windows 7
-  https://agrd.io/vpn-windows-7
+https://agrd.io/vpn-windows-7
 
 Скачайте файл `.exe` и запустите установщик.
 

@@ -33,5 +33,5 @@ sidebar_position: 4
 
 ## Ещё по теме
 
-- [General setup on most routers](/adguard-vpn-for-routers/installation/general-setup/)
-- [What is PSK (Pre-shared key)](/adguard-vpn-for-routers/solving-problems/pre-shared-key/)
+- [Общая настройка на большинстве роутеров](/adguard-vpn-for-routers/installation/general-setup/)
+- [Что такое PSK (предварительно согласованный ключ)](/adguard-vpn-for-routers/solving-problems/pre-shared-key/)

@@ -6,7 +6,7 @@ sidebar_position: 3
 :::note
 Вы также можете установить и запустить Docker-контейнер AdGuard VPN для Linux на роутерах MikroTik с RouterOS. Этот способ требует глубоких технических знаний, но предоставляет доступ ко всем функциям AdGuard VPN.
 
-For more information and detailed instructions, refer to [our dedicated guide](/adguard-vpn-for-linux/installation-and-setup/setting-up-on-a-router/mikrotik/).
+Для получения дополнительной информации обратитесь [к инструкции](/adguard-vpn-for-linux/installation-and-setup/setting-up-on-a-router/mikrotik/).
 :::
 
 Чтобы настроить AdGuard VPN на роутере MikroTik, выполните следующие действия:
@@ -54,4 +54,4 @@ For more information and detailed instructions, refer to [our dedicated guide](/
 ## Ещё по теме
 
 - [Общая настройка на большинстве роутеров](/adguard-vpn-for-routers/installation/general-setup/)
-- [What is PSK (Pre-shared key)](/adguard-vpn-for-routers/solving-problems/pre-shared-key/)
+- [Что такое PSK (предварительно согласованный ключ)](/adguard-vpn-for-routers/solving-problems/pre-shared-key/)

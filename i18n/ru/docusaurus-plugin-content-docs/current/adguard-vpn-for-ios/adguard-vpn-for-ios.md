@@ -5,76 +5,76 @@ sidebar_position: 1
 
 :::info
 
-This article covers the AdGuard VPN mobile app for iOS.
+В этой статье рассказывается о мобильном приложении AdGuard VPN для iOS.
 
-[Download AdGuard VPN for iOS](https://adguard-vpn.com/welcome.html)
+[Скачать AdGuard VPN для iOS](https://adguard-vpn.com/welcome.html)
 
 :::
 
-AdGuard VPN for iOS encrypts your internet traffic and routes it through a remote server, so your real IP address and location stay hidden. Use it to stay safe on public Wi-Fi, open websites and apps that are not available in your region, or keep advertisers and trackers from following you around the web. The app runs on [TrustTunnel, our own protocol](https://trusttunnel.org/), which is extremely difficult to detect and remains stable even with a poor Internet connection. To learn the basics, see [How a VPN works](/general/how-vpn-works/); for what makes our service different, see [Why AdGuard VPN is the better option](/general/why-adguard-vpn/).
+AdGuard VPN для iOS шифрует интернет-трафик и направляет его через удалённый сервер, поэтому ваш настоящий IP-адрес и местоположение остаются скрытыми. Используйте его, чтобы безопасно работать в общественных сетях Wi-Fi, открывать сайты и приложения, недоступные в вашем регионе, или не давать рекламодателям и трекерам следить за вами в интернете. Приложение работает на [TrustTunnel — нашем собственном протоколе](https://trusttunnel.org/): его очень сложно обнаружить, и он остаётся стабильным даже при плохом интернет-соединении. С основами можно познакомиться в статье [Как работает VPN](/general/how-vpn-works/), а о том, чем отличается наш сервис, — в статье [Чем хорош AdGuard VPN](/general/why-adguard-vpn/).
 
-## Starting with the app
+## Начало работы
 
-To use AdGuard VPN for iOS, first you need to log into your [AdGuard account](https://adguardaccount.com/). Вы можете войти в систему непосредственно с помощью ваших учётных данных AdGuard или с помощью Google, Apple ID или Facebook (если ваш аккаунт был зарегистрирован с использованием того же адреса электронной почты).
+Чтобы пользоваться AdGuard VPN для iOS, сначала войдите [в личный кабинет AdGuard](https://adguardaccount.com/). Вы можете войти в систему непосредственно с помощью ваших учётных данных AdGuard или с помощью Google, Apple ID или Facebook (если ваш аккаунт был зарегистрирован с использованием того же адреса электронной почты).
 
 Если у вас нет аккаунта AdGuard, создайте его.
 
-On the main screen, you can see the _Connect_ (_Disconnect_) button and the list of available servers (we call them _locations_). У каждого сервера есть своя локация (определённая страна и город) и пинг.
+На главном экране есть кнопка _Подключить_ (_Отключить_) и список доступных серверов (_локаций_). У каждого сервера есть своя локация (определённая страна и город) и пинг.
 
 Пинг — это время ответа сервера в миллисекундах. Он указывает, насколько быстрым будет VPN-соединение при подключении к этой локации. Выбор сервера с пингом 22 мс означает, что пакет данных, отправленный на этот сервер, будет возвращён через 22 мс.
 
 С AdGuard VPN вы можете выбирать из более чем 85 локаций в десятках стран.
 
-![Home and locations \*mobile_border](https://cdn.adguardvpn.com/content/kb/vpn/ios/2.7/home-locations-vpn-ios.png)
+![Главный экран и локации \*mobile_border](https://cdn.adguardvpn.com/content/kb/vpn/ios/2.7/home-locations-vpn-ios.png)
 
-To quickly connect or disconnect and select a location without opening the app, long-press the AdGuard VPN icon on the Home screen. The menu also lets you remove, move, or share the app.
+Чтобы быстро подключиться, отключиться или выбрать локацию, не открывая приложение, нажмите и удерживайте иконку AdGuard VPN на главном экране. В этом меню также можно удалить, переместить приложение или поделиться им.
 
 ![Quick actions \*mobile_border](https://cdn.adguardvpn.com/content/kb/vpn/ios/2.2/quick-action-menu.png)
 
-- [Installation and removal](/adguard-vpn-for-ios/installation/)
-- [Saved locations](/adguard-vpn-for-ios/features/saved-locations/)
+- [Установка и удаление](/adguard-vpn-for-ios/installation/)
+- [Сохранённые локации](/adguard-vpn-for-ios/features/saved-locations/)
 
-## Using VPN for selected websites and apps
+## Использование VPN для отдельных сайтов и приложений
 
-По умолчанию, AdGuard VPN активен для всех сайтов, кроме тех, что добавлены в исключения. Вы также можете включить его выборочно — VPN будет активен только для указанных сайтов. To switch to this mode, tap _Change mode_.
+По умолчанию, AdGuard VPN активен для всех сайтов, кроме тех, что добавлены в исключения. Вы также можете включить его выборочно — VPN будет активен только для указанных сайтов. Чтобы переключиться на этот режим, нажмите _Изменить режим_.
 
-- [Exclusions](/adguard-vpn-for-ios/features/exclusions/)
+- [Исключения](/adguard-vpn-for-ios/features/exclusions/)
 
 ## Настройки приложения
 
-In _General settings_, you can choose a DNS server, change the app theme, enable Kill Switch, and allow sending technical and interaction data. _Advanced settings_ contain the operating mode, logging level, log export, and diagnostic data. _Low-level settings_ include the VPN protocol, strict VPN routing, and IP range exclusions.
+В _Основных настройках_ можно выбрать DNS-сервер, сменить тему приложения, включить Kill Switch и разрешить отправку технических данных и данных о взаимодействии. В _Расширенных настройках_ есть режим работы, уровень логирования, экспорт логов и диагностические данные. В _Низкоуровневых настройках_ есть протокол VPN, строгая маршрутизация VPN и исключения диапазонов IP.
 
-- [General settings](/adguard-vpn-for-ios/features/general-settings/)
-- [Advanced settings](/adguard-vpn-for-ios/features/advanced-settings/)
-- [Low-level settings](/adguard-vpn-for-ios/features/low-level-settings/)
+- [Основные настройки](/adguard-vpn-for-ios/features/general-settings/)
+- [Расширенные настройки](/adguard-vpn-for-ios/features/advanced-settings/)
+- [Низкоуровневые настройки](/adguard-vpn-for-ios/features/low-level-settings/)
 
-## Shortcuts and automation
+## Быстрые команды и автоматизация
 
-Connect and disconnect with Shortcuts, Siri, a Home Screen widget, or Control Center. Automation lets AdGuard VPN turn on or off automatically depending on the apps you open or the Wi-Fi network you join.
+Connect and disconnect with Shortcuts, Siri, a Home Screen widget, or Control Center. Автоматизация позволяет AdGuard VPN включаться и выключаться автоматически в зависимости от того, какие приложения вы открываете или к какой сети Wi-Fi подключаетесь.
 
-- [Shortcuts](/adguard-vpn-for-ios/features/shortcuts/)
-- [Automation](/adguard-vpn-for-ios/features/automation/)
+- [Быстрые команды](/adguard-vpn-for-ios/features/shortcuts/)
+- [Автоматизация](/adguard-vpn-for-ios/features/automation/)
 
 ## Как совместить работу AdGuard VPN и Блокировщика рекламы AdGuard
 
-AdGuard VPN can work simultaneously with AdGuard Ad Blocker for iOS in Integrated mode. If you already have AdGuard Ad Blocker installed, the mode turns on automatically; otherwise, you can switch to it in _Advanced settings_.
+AdGuard VPN может работать одновременно с Блокировщиком рекламы AdGuard для iOS в интегрированном режиме. Если Блокировщик рекламы AdGuard уже установлен, режим включится автоматически; иначе переключиться на него можно в _Расширенных настройках_.
 
-- [Compatibility with AdGuard Ad Blocker](/adguard-vpn-for-ios/compatibility-with-adguard-ad-blocker/)
+- [Совместимость с Блокировщиком рекламы AdGuard](/adguard-vpn-for-ios/compatibility-with-adguard-ad-blocker/)
 
 ## Решение проблем
 
-Known issues and possible solutions for connection problems, App Store availability, subscriptions purchased via the App Store, and Hide My Email.
+Известные проблемы и возможные решения: подключение, доступность в App Store, подписки, купленные через App Store, и Hide My Email.
 
-- [Solving problems](/adguard-vpn-for-ios/solving-problems/)
+- [Решение проблем](/adguard-vpn-for-ios/solving-problems/)
 
 ## Экран подписки
 
 Если вы используете бесплатную версию AdGuard VPN, на нижней панели вкладок будет вкладка с иконкой стрелки. В этом разделе кратко описаны основные преимущества платной версии приложения. Вы можете выбрать годовую или месячную подписку.
 
-![Subscription \*mobile_border](https://cdn.adguardvpn.com/content/kb/vpn/ios/2.2/unlimited.png)
+![Подписка \*mobile_border](https://cdn.adguardvpn.com/content/kb/vpn/ios/2.2/unlimited.png)
 
 ## Поддержка
 
-The Support screen (_Settings_ → _Support_) has a number of helpful features: _FAQ_, _Report a bug_, _Request a feature_, and _Rate app_. Последняя позволяет оценить AdGuard VPN для iOS в App Store.
+На экране поддержки (_Настройки_ → _Поддержка_) есть несколько полезных функций: _FAQ_, _Сообщить об ошибке_, _Предложить функцию_ и _Оценить приложение_. Последняя позволяет оценить AdGuard VPN для iOS в App Store.
 
-![Support \*mobile_border](https://cdn.adguardvpn.com/content/kb/vpn/ios/2.2/support.png)
+![Поддержка \*mobile_border](https://cdn.adguardvpn.com/content/kb/vpn/ios/2.2/support.png)
