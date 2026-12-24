@@ -1,9 +1,9 @@
 ---
-title: Statistics
+title: Статистика
 sidebar_position: 4
 ---
 
-![Statistics screen](https://cdn.adguardvpn.com/content/kb/vpn/mac/statistics_en.png)
+![Экран статистики](https://cdn.adguardvpn.com/content/kb/vpn/mac/statistics_en.png)
 
 На экране статистики представлена подробная информация о расходе трафика в зависимости от локации и приложения, а также о наиболее часто используемых локациях и приложениях. Просматривайте данные за день, месяц или за всё время использования AdGuard VPN для Mac.
 
@@ -11,4 +11,4 @@ sidebar_position: 4
 
 ## Ещё по теме
 
-- [Benefits of AdGuard VPN Unlimited](/general/free-vs-unlimited/)
+- [Преимущества AdGuard VPN Unlimited](/general/free-vs-unlimited/)

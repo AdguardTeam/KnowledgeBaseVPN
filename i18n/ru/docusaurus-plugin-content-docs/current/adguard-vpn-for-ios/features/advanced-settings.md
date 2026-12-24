@@ -3,13 +3,13 @@ title: Продвинутые настройки
 sidebar_position: 5
 ---
 
-To open _Advanced_ settings, tap the Settings icon (⚙) in the bottom right corner of the app’s main screen, then tap _General_ → _Advanced_.
+Чтобы открыть _Расширенные_ настройки, нажмите иконку настроек (⚙) в правом нижнем углу главного экрана приложения, затем выберите _Основные_ → _Расширенные_.
 
-In _Advanced_ settings, you can find several sections — _Operating mode_, _Logging level_, _Export logs and system info_, and _Diagnostic data_. The _Low-level settings_ section at the bottom of the screen is described in a [separate article](/adguard-vpn-for-ios/features/low-level-settings/).
+В _Расширенных_ настройках есть несколько разделов: _Режим работы_, _Уровень логирования_, _Экспорт логов и системной информации_ и _Диагностические данные_. Раздел _Низкоуровневые настройки_ внизу экрана описан в [отдельной статье](/adguard-vpn-for-ios/features/low-level-settings/).
 
 ## Режим работы
 
-AdGuard VPN for iOS can operate in two modes: **VPN** and **Integrated**.
+AdGuard VPN для iOS может работать в двух режимах: **VPN** и **Интегрированный**.
 
 The _VPN_ mode uses [TrustTunnel](https://trusttunnel.org/) — a modern, open-source protocol developed by us. Он обеспечивает лучшую комбинацию скорости и безопасности соединения. In this mode, AdGuard VPN will not work with [AdGuard Ad Blocker for iOS](https://adguard.com/adguard-ios/overview.html).
 
@@ -48,4 +48,4 @@ Low-level settings include the VPN protocol, strict VPN routing, IPv6 interface,
 ## Ещё по теме
 
 - [Low-level settings](/adguard-vpn-for-ios/features/low-level-settings/)
-- [How to collect and send logs](/adguard-vpn-for-ios/solving-problems/logs/)
+- [Как собрать и отправить логи](/adguard-vpn-for-ios/solving-problems/logs/)

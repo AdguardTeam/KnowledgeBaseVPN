@@ -5,7 +5,7 @@ sidebar_position: 4
 
 ## Požadavky na systém
 
-**Operating system version**: macOS 12 Monterey or higher
+**Operating system version**: macOS 13 Ventura or higher
 
 **RAM**: alespoň 2 GB
 
@@ -39,7 +39,7 @@ Mezi verzí z Mac App Store a samostatnou verzí aplikace AdGuard VPN pro Mac ex
 
 ### Instalace ve starších verzích macOS
 
-AdGuard VPN for Mac requires macOS 12 Monterey or later. If you’re using macOS 10.15 Catalina, you can still [download and install an older, compatible version](https://agrd.io/adguard_vpn_for_macoscatalina) of the app.
+AdGuard VPN for Mac requires macOS 13 Ventura or later. If you’re using macOS 12 Monterey, you can still [download and install an older, compatible version](https://agrd.io/vpn-macos-12) of the app.
 
 ## Sign in to AdGuard VPN for Mac
 

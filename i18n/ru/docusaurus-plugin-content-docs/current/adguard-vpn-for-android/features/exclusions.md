@@ -57,7 +57,7 @@ If you’ve accidentally deleted a domain or subdomain, just tap _Reset to defau
 
 Если язык вашего приложения русский, вы можете добавить в список исключений популярные российские сайты и сервисы — банки, государственные службы и маркетплейсы.
 
-After two successful VPN connections in _General_ mode, a dialog appears on the main screen, offering to add the list with one tap.
+После двух успешных VPN-подключений в _общем_ режиме на главном экране появляется окно с предложением добавить список в одно касание.
 
 :::note
 
@@ -81,5 +81,5 @@ In _Integrated mode_, you can only manage apps through AdGuard Ad Blocker.
 
 ## Ещё по теме
 
-- [VPN modes and Exclusion lists](/general/vpn-modes-exclusions/)
+- [Режимы VPN и списки исключений](/general/vpn-modes-exclusions/)
 - [Routing WhatsApp and Discord traffic in Selective mode](/general/selective-mode-filtering-issues/)

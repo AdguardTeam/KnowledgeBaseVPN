@@ -7,7 +7,7 @@ sidebar_position: 5
 
 Иногда служба поддержки может попросить сделать скриншот, чтобы лучше понять проблему. Некоторые пользователи испытывают с этим трудности, особенно если речь идёт о снимках отдельного окна или определённой области экрана. Если вы узнали себя в этом описании, не переживайте. Данная статья подробно расскажет о различных способах создания скриншотов на популярных платформах.
 
-## Screenshots on different platforms
+## Скриншоты на разных платформах
 
 В этом разделе приведены все необходимые комбинации для создания скриншотов на компьютерах и мобильных устройствах на различных платформах.
 
@@ -17,20 +17,20 @@ sidebar_position: 5
 
 На большинстве устройств Android используется следующая комбинация для снятия снимков экрана:
 
-- **Press and hold both the _Volume Down_ and the _Power_ buttons for 1–2 seconds**
+- **Нажмите и удерживайте кнопки _Уменьшение громкости_ и _Питание_ 1–2 секунды**
 
 Android сделает снимок всего экрана и сохранит его как фотографию. которую вы сможете найти в папке Скриншот в Галерее.
 
 Как уже было сказано, комбинации кнопок, позволяющие сделать снимок экрана, могут отличаться в зависимости от конкретного устройства. Ниже приведены другие возможные комбинации:
 
-- **Hold down at once _Home_ and _Power_ buttons for 1–2 seconds;**
-- **Hold down at once the _Back_ and the _Home_ buttons**
+- **Одновременно удерживайте кнопки _Домой_ и _Питание_ 1–2 секунды;**
+- **Одновременно удерживайте кнопки _Назад_ и _Домой_**
 
 Некоторые устройства на платформе Android версии 8 и выше позволяют сделать скриншот с помощью прикосновения и проведения ребром ладони по экрану устройства (слева направо или справа налево).
 
-If this method doesn’t work, check _Settings_ → _Advanced features_ → _Motions and gestures_ → enable _Palm swipe to capture_.
+Если этот способ не работает, откройте _Настройки_ → _Дополнительные функции_ → _Движения и жесты_ → включите _Снимок экрана ладонью_.
 
-Besides, you can always use any special apps for taking screenshots on your devices, for example — _Screenshot Easy_, _Screenshot Ultimate_, _Screenshot Snap_, etc.
+Кроме того, для скриншотов на устройствах всегда можно использовать специальные приложения, например _Screenshot Easy_, _Screenshot Ultimate_, _Screenshot Snap_ и другие.
 
 ### iOS
 
@@ -38,19 +38,19 @@ Besides, you can always use any special apps for taking screenshots on your devi
 
 Для того, чтобы сделать скриншот на iOS-устройстве, воспользуйтесь следующей комбинацией:
 
-- **Press the _Sleep/Wake_ (side) button and the _Home_ button at the same time, then quickly release them**
+- **Одновременно нажмите кнопку _Сон/Пробуждение_ (боковую) и кнопку _Домой_, затем быстро отпустите их**
 
 Для iPhone X и более поздних версий:
 
-- **Press the _Sleep/Wake_ button and the _Volume Up_ button at the same time, then quickly release them**
+- **Одновременно нажмите кнопку _Сон/Пробуждение_ и кнопку _Увеличение громкости_, затем быстро отпустите их**
 
-iOS сделает снимок всего экрана и сохранит его как фотографию. You can find it in a standard Photo app.
+iOS сделает снимок всего экрана и сохранит его как фотографию. Вы найдёте его в стандартном приложении «Фото».
 
 ### Windows
 
-- **To take a screenshot on a Windows device, press the _PrtScn_ button**
+- **Чтобы сделать скриншот на устройстве Windows, нажмите _PrtScn_**
 
-On some devices, you first have to press and hold _Fn_ before pressing _PrtScn_.
+На некоторых устройствах сначала нужно зажать _Fn_, а затем нажать _PrtScn_.
 
 :::note
 
@@ -62,46 +62,46 @@ Windows сделает снимок всего экрана и скопируе�
 
 Чтобы сделать снимок активного окна, используйте следующую комбинацию:
 
-- **Hold down _Alt_ and press _PrtScn_ (or _Fn + Alt + PrtScn_ on some laptops)**
+- **Зажмите _Alt_ и нажмите _PrtScn_ (или _Fn + Alt + PrtScn_ на некоторых ноутбуках)**
 
 Для того, чтобы сделать скриншот определенной области экрана, воспользуйтесь следующей комбинацией:
 
-- **Hold down _Win_ (the Windows button) and _Shift_ and press _S_**
+- **Зажмите _Win_ (кнопку Windows) и _Shift_ и нажмите _S_**
 
-После того, как вы сделаете скриншот, он сохранится в буфере обмена. Usually, you will then be able to paste it into a document using the standard button combination _Ctrl + V_. Alternatively, if you need to save the screenshot into a file, you should open the standard **Paint** program (or any other app that can work with images). Paste your screenshot there using the same button combination or by clicking the Paste button (usually in the top left corner of the screen) and then save it.
+После того, как вы сделаете скриншот, он сохранится в буфере обмена. Обычно после этого скриншот можно вставить в документ стандартным сочетанием _Ctrl + V_. Если нужно сохранить скриншот в файл, откройте стандартную программу **Paint** (или любое другое приложение для работы с изображениями). Вставьте скриншот, используя ту же комбинацию кнопок или кликнув кнопку Вставить в левом верхнем углу страницы, а затем сохраните его.
 
-Windows 8 and 10 let you take a screenshot very quickly with a _Win + PrtScn_ combination. Как только вы нажмете эти кнопки, снимок экрана будет автоматически сохранён в виде файла в вашей папке Картинки → Папка скриншотов.
+В Windows 8 и 10 скриншот можно сделать сочетанием _Win + PrtScn_. Как только вы нажмете эти кнопки, снимок экрана будет автоматически сохранён в виде файла в вашей папке Картинки → Папка скриншотов.
 
-There is also a dedicated program for taking screenshots called _Snipping Tool_ that you can find via Start menu among standard programs of your computer. Ножницы позволяют сделать скриншот любой области экрана или всего экрана целиком. Сделав сннимок экрана с помощью этой программы, вы можете отредактировать изображение и сохранить его.
+Есть и специальная программа для скриншотов — _Ножницы_. Её можно найти в меню «Пуск» среди стандартных программ компьютера. Ножницы позволяют сделать скриншот любой области экрана или всего экрана целиком. Сделав сннимок экрана с помощью этой программы, вы можете отредактировать изображение и сохранить его.
 
-Besides, you can also try using different apps for taking screenshots on your computer, like **PicPick**, **Nimbus Screenshot**, **Screenshot Captor**, **Snipaste**, **Monosnap**, etc.
+Кроме того, на компьютере можно использовать разные приложения для скриншотов, например **PicPick**, **Nimbus Screenshot**, **Screenshot Captor**, **Snipaste**, **Monosnap** и другие.
 
 ### macOS
 
 Чтобы сделать скриншот на Mac, используйте следующую комбинацию:
 
-- **Press and hold together _⌘ Cmd + Shift + 3_**
+- **Нажмите и удерживайте _⌘ Cmd + Shift + 3_**
 
 Mac сделает снимок всего экрана и сохранит его в виде файла на рабочем столе.
 
 Чтобы сделать снимок активного окна, используйте следующую комбинацию:
 
-- **Press and hold together _⌘ Cmd + Shift + 4 + Space bar_.  Указатель мыши изменится на значок камеры. Щёлкните по окну, чтобы захватить его. Press the Esc button to cancel taking a screenshot**
+- **Нажмите и удерживайте _⌘ Cmd + Shift + 4 + Пробел_.  Указатель мыши изменится на значок камеры. Щёлкните по окну, чтобы захватить его. Нажмите Esc, чтобы отменить создание скриншота**
 
 Для того, чтобы сделать скриншот определенной области экрана, воспользуйтесь следующей комбинацией:
 
-- **Press and hold together _⌘ Cmd + Shift + 4_**. Перетащите перекрестие, чтобы выделить нужную область. Release your mouse or trackpad to take a screenshot, press the Esc button to cancel it.
+- **Нажмите и удерживайте _⌘ Cmd + Shift + 4_**. Перетащите перекрестие, чтобы выделить нужную область. Отпустите кнопку мыши или трекпада, чтобы сделать снимок экрана, для отмены нажмите Esc.
 
-To take a screenshot of the _Touch Bar_ (MacBook Pro) use the following combination:
+Чтобы сделать скриншот _Touch Bar_ (MacBook Pro), используйте сочетание:
 
-- **Hold down _⌘ Cmd + Shift + 6_**
+- **Зажмите _⌘ Cmd + Shift + 6_**
 
-Your Mac captures the entire _Touch Bar_ and saves it as a file on the desktop.
+Mac снимет весь _Touch Bar_ и сохранит файл на рабочем столе.
 
-To copy a screenshot to the clipboard instead of saving it, hold down _Ctrl_ together with any of the combinations above. Then you can paste the screenshot (from the clipboard) into a document or an image you are currently editing by using _Cmd + V_ combination.
+Чтобы скопировать скриншот в буфер обмена, а не сохранять его, удерживайте _Ctrl_ вместе с любым из сочетаний выше. Затем скриншот можно вставить из буфера обмена в документ или изображение, которое вы редактируете, сочетанием _Cmd + V_.
 
-You can also take screenshots by using **Preview** and choosing **Take screenshot** (of the selected area, window, or the entire screen). With **Preview** you can save your screenshots in JPG, TIFF, PDF, and other file formats.
+Скриншоты можно делать и через **Preview**: выберите **Снять скриншот** (выбранной области, окна или всего экрана). В **Preview** скриншоты можно сохранять в JPG, TIFF, PDF и других форматах.
 
 ## Ещё по теме
 
-- [How to report a bug](/community-guides/report-a-bug/)
+- [Как сообщить об ошибке](/community-guides/report-a-bug/)

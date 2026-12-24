@@ -3,21 +3,21 @@ title: Как сообщить о проблеме
 sidebar_position: 4
 ---
 
-If you spot a bug in AdGuard VPN or just want to share your suggestion with our developers, let us know. The preferred way to do it is GitHub:
+Если вы нашли ошибку в AdGuard VPN или хотите поделиться идеей с разработчиками, сообщите нам. Лучше всего сделать это на GitHub:
 
-1. Go to [GitHub](https://github.com/AdguardTeam/) and find the repository for the product you are using.
-2. Check the existing issues to make sure the problem hasn’t been reported yet.
-3. Create a new issue and describe the bug or feature request in detail.
+1. Перейдите на [GitHub](https://github.com/AdguardTeam/) и найдите репозиторий продукта, которым пользуетесь.
+2. Проверьте существующие задачи, чтобы убедиться, что о проблеме ещё не сообщали.
+3. Создайте новую задачу и подробно опишите ошибку или предложение.
 
-If you want to support the implementation of a new feature or bugfix, you can vote for it on GitHub — just react with some emoji.
+Если хотите поддержать реализацию новой функции или исправление ошибки, проголосуйте за неё на GitHub — просто поставьте реакцию эмодзи.
 
-You can also use other channels:
+Можно воспользоваться и другими каналами:
 
-- Find us on [social media](https://adguard-vpn.com/discuss.html). This is not the most efficient way to discuss technical matters, but we’ll always try to be helpful.
+- Найдите нас в [соцсетях](https://adguard-vpn.com/discuss.html). Это не самый эффективный способ обсуждать технические вопросы, но мы всегда постараемся помочь.
 
-- Email our support team from the Support tab in the app or write directly to [support@adguard.com](mailto:support@adguard.com).
+- Напишите нам из вкладки «Поддержка» в приложении или напрямую на [support@adguard.com](mailto:support@adguard.com).
 
 ## Ещё по теме
 
-- [How to take a screenshot](/community-guides/take-screenshot/)
-- [How to join beta and nightly testing](/community-guides/beta-testing/)
+- [Как сделать скриншот](/community-guides/take-screenshot/)
+- [Как присоединиться к бета- и nightly-тестированию](/community-guides/beta-testing/)

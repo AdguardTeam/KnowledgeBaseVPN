@@ -5,25 +5,25 @@ sidebar_position: 6
 
 :::caution
 
-Changing _Low-level settings_ can cause problems with the performance of AdGuard VPN, may break the Internet connection, or compromise your security and privacy. You should only change these settings if you know what you are doing, or if you were asked to do so by our support team.
+Изменение _Низкоуровневых настроек_ может ухудшить работу AdGuard VPN, нарушить интернет-соединение или поставить под угрозу вашу безопасность и конфиденциальность. Изменять эти настройки следует только в том случае, если вы знаете, что делаете, или если вас об этом попросила наша служба поддержки.
 
 :::
 
-To access _Low-level settings_, open AdGuard VPN, tap the Settings icon (⚙) in the bottom right corner of the main screen, and go to _General_ → _Advanced_. The _Low-level settings_ section is at the bottom of the screen, below _Export logs and system info_ and _Diagnostic data_.
+Чтобы открыть _Низкоуровневые настройки_, запустите AdGuard VPN, нажмите иконку настроек (⚙) в правом нижнем углу главного экрана и выберите _Основные_ → _Расширенные_. Раздел _Низкоуровневые настройки_ — внизу экрана, под пунктами _Экспорт логов и системной информации_ и _Диагностические данные_.
 
 ## протокол AdGuard VPN
 
-By default, the AdGuard VPN protocol uses dynamic protocol selection (_Auto-select_). AdGuard VPN automatically figures out which protocol — TrustTunnel HTTP/2 or TrustTunnel QUIC — will give you the best performance and switches to it instantly. Это повышает скорость и стабильность VPN, что особенно полезно в регионах, где использование VPN ограничено или ненадежно.
+По умолчанию протокол AdGuard VPN выбирается динамически (_Автоматический выбор_). AdGuard VPN сам определяет, какой протокол — TrustTunnel HTTP/2 или TrustTunnel QUIC — обеспечит лучшую производительность, и сразу переключается на него. Это повышает скорость и стабильность VPN, что особенно полезно в регионах, где использование VPN ограничено или ненадежно.
 
-If you wish, you can switch AdGuard VPN to use only TrustTunnel HTTP/2 or TrustTunnel QUIC instead of _Auto-select_. Каждый протокол имеет свои преимущества, но оптимальный выбор может зависеть от вашего местоположения, состояния сети и даже от сервера, к которому вы подключаетесь.
+При желании можно переключить AdGuard VPN на TrustTunnel HTTP/2 или TrustTunnel QUIC вместо _Автоматического выбора_. Каждый протокол имеет свои преимущества, но оптимальный выбор может зависеть от вашего местоположения, состояния сети и даже от сервера, к которому вы подключаетесь.
 
-- **Auto-select**: select protocol based on speed and network conditions.
-- **TrustTunnel HTTP/2**: our protocol based on HTTP/2-over-TLS.
-- **TrustTunnel QUIC**: our protocol based on HTTP/3 over QUIC.
+- **Автоматический выбор**: протокол выбирается по скорости и условиям сети.
+- **TrustTunnel HTTP/2**: наш протокол на основе HTTP/2-over-TLS.
+- **TrustTunnel QUIC**: наш протокол на основе HTTP/3 over QUIC.
 
-## Strict VPN routing
+## Строгая VPN-маршрутизация
 
-When enabled, AdGuard VPN prevents apps from bypassing the VPN by forcing their traffic through the VPN tunnel. This setting is disabled by default.
+Если включить, AdGuard VPN не даёт приложениям обходить VPN, направляя их трафик через VPN-туннель. Эта настройка отключена по умолчанию.
 
 ## IPv6-интерфейс
 
@@ -56,4 +56,4 @@ Before you choose between IPv6 and IPv4, make sure that your network supports th
 ## Ещё по теме
 
 - [Advanced settings](/adguard-vpn-for-ios/features/advanced-settings/)
-- [What type of encryption is used in AdGuard VPN](/general/adguard-vpn-encryption/)
+- [Какое шифрование используется в AdGuard VPN](/general/adguard-vpn-encryption/)

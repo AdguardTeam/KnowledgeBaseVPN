@@ -5,21 +5,21 @@ sidebar_position: 2
 
 По умолчанию AdGuard VPN для Windows работает везде. Вы можете добавить в список исключений сайты и приложения, которые хотите исключить из VPN-туннеля. Или же AdGuard VPN может работать только на тех сайтах и приложениях, которые вы укажете в списке исключений. Обратите внимание, что эти два списка исключений не зависят друг от друга.
 
-![Exclusions \*border](https://cdn.adguardvpn.com/content/kb/VPN/windows/new_exclusions_screen.png)
+![Исключения \*border](https://cdn.adguardvpn.com/content/kb/VPN/windows/new_exclusions_screen.png)
 
-You can add websites to exclusions **manually** by entering their domain names. The app also offers you an option to choose popular websites **from the list**.
+Сайты можно добавлять в исключения **вручную**, вводя их доменные имена. Также приложение позволяет выбрать популярные сайты **из списка**.
 
-![Add Exclusions from list \*border](https://cdn.adguardvpn.com/content/kb/VPN/windows/new_exclusions_from_list_en.png)
+![Добавить исключения из списка \*border](https://cdn.adguardvpn.com/content/kb/VPN/windows/new_exclusions_from_list_en.png)
 
 :::note
 
-При ручном добавлении доменов нужно учитывать некоторые детали. For example, if you manually exclude the domain `google.com`, all the subdomains `*.google.com` will also be added to the exclusions list. However, domain names with other top-level domains such as `google.es` or `google.it` will not be excluded. Or you can add `youtube.com` to the exclusions, but the domain of the same service `youtu.be` will not be included in the list.
+При ручном добавлении доменов нужно учитывать некоторые детали. Например, если вручную исключить домен `google.com`, в список исключений попадут и все его поддомены `*.google.com`. Однако домены с другими зонами, например `google.es` или `google.it`, исключены не будут. Или можно добавить в исключения `youtube.com`, но домен того же сервиса `youtu.be` в список не попадёт.
 
 :::
 
-We recommend using the **From the list** option. Сайты сгруппированы в восемь категорий: Сервисы для работы, Сервисы потокового видео, Социальные сети, Шопинг, Поисковые системы, Мессенджеры, Игры. В каждую группу мы поместили все доменные имена и поддомены, относящиеся к каждому сервису.
+Рекомендуем использовать вариант **Из списка**. Сайты сгруппированы в восемь категорий: Сервисы для работы, Сервисы потокового видео, Социальные сети, Шопинг, Поисковые системы, Мессенджеры, Игры. В каждую группу мы поместили все доменные имена и поддомены, относящиеся к каждому сервису.
 
-:::info Browsers added to Exclusions
+:::info Браузеры в исключениях
 
 Начиная с версии 2.4, все браузеры автоматически добавляются в список исключений, когда ВПН активен только для выбранных приложений и сайтов. Это изменение обеспечит больше удобства пользователям, которые часто путались и не знали, считать ли свои браузеры приложениями или нет. Это применимо при следующих условиях:
 
@@ -30,9 +30,9 @@ We recommend using the **From the list** option. Сайты сгруппиров
 
 ## Импорт/экспорт списков исключений
 
-To export the list of exclusions from AdGuard VPN for Windows to your computer, click **Export exclusions**, select the folder where the list will be stored and click **Save**. The archive `exclusions.zip` with two `.txt` files will be downloaded, one for each of the lists. Вы можете их редактировать, добавляя новые исключения или удаляя старые.
+Чтобы экспортировать список исключений из AdGuard VPN для Windows на компьютер, нажмите **Экспортировать исключения**, выберите папку для сохранения и нажмите **Сохранить**. Скачается архив `exclusions.zip` с двумя файлами `.txt` — по одному для каждого списка. Вы можете их редактировать, добавляя новые исключения или удаляя старые.
 
-On the destination device, open AdGuard VPN, click _Exclusions_, and select _Websites_ or _Apps_. Click _Import exclusions_ and select the received archive.
+На другом устройстве откройте AdGuard VPN, нажмите _Исключения_ и выберите _Сайты_ или _Приложения_. Нажмите _Импортировать исключения_ и выберите полученный архив.
 
 ## Исключения подсетей
 
@@ -40,4 +40,4 @@ On the destination device, open AdGuard VPN, click _Exclusions_, and select _Web
 
 ## Ещё по теме
 
-- [VPN modes and Exclusion lists](/general/vpn-modes-exclusions/)
+- [Режимы VPN и списки исключений](/general/vpn-modes-exclusions/)

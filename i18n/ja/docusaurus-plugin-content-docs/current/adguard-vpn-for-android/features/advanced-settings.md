@@ -5,9 +5,15 @@ sidebar_position: 5
 
 To open _Advanced settings_, tap the gear icon in the bottom right corner of the screen and select _Advanced_.
 
-![Advanced \*mobile_border](https://cdn.adtidy.org/blog/new/mbc4icryptoon.png)
+![Advanced settings \*mobile_border](https://cdn.adguard-vpn.com/content/kb/vpn/android/advanced.png)
 
 The _Advanced_ section is a set of settings that are not as commonly used.
+
+_Automation_ allows third-party task automation apps (such as Tasker, MacroDroid, or Automate) to manage AdGuard VPN using Android intents. By default, automation is disabled. You can turn it on directly on the _Advanced_ screen or on the _Automation_ screen itself.
+
+To prevent unauthorized control by other apps, all incoming commands require an automation password. The app automatically generates a random password upon installation, which you can change to a custom one (at least 4 characters) by tapping _Password_. The copy icon next to the field copies the formatted parameter string (`password:<your_password>`) directly to your clipboard.
+
+Tapping _Automation rules_ opens the [automation guide](/adguard-vpn-for-android/features/automation/) in the Knowledge Base with supported intent actions, setup examples, and troubleshooting tips.
 
 _Operating mode_ allows you to specify how your traffic is routed. There are three modes: VPN, SOCKS5, and Integrated mode. In the _VPN_ mode, all traffic is routed through AdGuard VPN. In the _SOCKS5_ mode, AdGuard VPN runs a local proxy server that can be used by other apps for traffic routing. _Integrated mode_ allows AdGuard VPN and AdGuard Ad Blocker to work together. Read more about it in [Compatibility with AdGuard Ad Blocker](/adguard-vpn-for-android/compatibility-with-adguard-ad-blocker/).
 
@@ -31,3 +37,4 @@ The last section of _Advanced settings_ is [_Low-level settings_](/adguard-vpn-f
 
 - [Low-level settings](/adguard-vpn-for-android/features/low-level-settings/)
 - [Compatibility with AdGuard Ad Blocker](/adguard-vpn-for-android/compatibility-with-adguard-ad-blocker/)
+- [Automation](/adguard-vpn-for-android/features/automation/)

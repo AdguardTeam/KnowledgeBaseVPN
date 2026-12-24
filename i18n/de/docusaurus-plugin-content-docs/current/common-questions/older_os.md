@@ -32,15 +32,18 @@ Apple erlaubt es nicht, ältere App-Versionen manuell zu installieren. Wenn auf 
 
 ## macOS
 
-AdGuard VPN für Mac erfordert ab der Beta-Version 2.9 **macOS 12 Monterey oder höher**.
+AdGuard VPN for Mac requires **macOS 13 Ventura or later** starting with beta version 2.11.
 
 Wenn auf Ihrem Mac eine ältere macOS-Version installiert ist, installieren Sie eine der folgenden Versionen:
 
 - macOS-Versionen vor 10.15
-  https://agrd.io/vpn-macos-10-15
+https://agrd.io/vpn-macos-10-15
 
 - macOS 10.15–11
-  https://agrd.io/vpn-macos-10-15-11
+https://agrd.io/vpn-macos-10-15-11
+
+- macOS 12
+https://agrd.io/vpn-macos-12
 
 Laden Sie die `.dmg`-Datei herunter und installieren Sie die App wie gewohnt.
 
@@ -51,7 +54,7 @@ Für AdGuard VPN für Windows ist **Windows 8 oder höher** erforderlich.
 Wenn Sie eine ältere Windows-Version verwenden, installieren Sie bitte die folgende Version:
 
 - Windows 7
-  https://agrd.io/vpn-windows-7
+https://agrd.io/vpn-windows-7
 
 Laden Sie die `.exe`-Datei herunter und führen Sie das Installationsprogramm aus.
 

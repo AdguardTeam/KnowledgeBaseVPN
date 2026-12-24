@@ -3,11 +3,11 @@ title: Как совместить работу AdGuard VPN и Блокиров�
 sidebar_position: 3
 ---
 
-AdGuard VPN has two operating modes: _VPN_ and _Integrated_.
+У AdGuard VPN два режима работы: _VPN_ и _Интегрированный_.
 
-The _VPN_ mode is enabled by default and uses [TrustTunnel](https://trusttunnel.org/) — a modern, open-source protocol developed by us. Он обеспечивает лучшую комбинацию скорости и безопасности соединения. Однако этот режим работы не позволяет одновременно работать AdGuard VPN и Блокировщику рекламы AdGuard.
+Режим _VPN_ включён по умолчанию и использует [TrustTunnel](https://trusttunnel.org/) — современный протокол с открытым исходным кодом, разработанный нами. Он обеспечивает лучшую комбинацию скорости и безопасности соединения. Однако этот режим работы не позволяет одновременно работать AdGuard VPN и Блокировщику рекламы AdGuard.
 
-_Integrated mode_, in turn, uses the IPsec protocol, which makes it possible for the AdGuard apps to work together.
+_Интегрированный режим_, в свою очередь, использует протокол IPsec — благодаря ему приложения AdGuard работают вместе.
 
 Если у вас при установке AdGuard VPN уже есть Блокировщик AdGuard, то этот режим включится автоматически и позволит вам пользоваться нашими приложениями одновременно.
 
@@ -15,17 +15,17 @@ _Integrated mode_, in turn, uses the IPsec protocol, which makes it possible for
 
 1. Откройте приложение AdGuard VPN для iOS и нажмите на иконку Настроек ⚙ в правом нижнем углу экрана.
 
-2. Tap _General_ → _Operating mode_.
+2. Нажмите _Основные_ → _Режим работы_.
 
-3. Switch the mode from _VPN_ to _Integrated_. Готово!
+3. Переключите режим с _VPN_ на _Интегрированный_. Готово!
 
 :::note
 
-In _Integrated mode_, _Exclusions_ and _DNS server_ are not available.
+В _Интегрированном режиме_ недоступны _Исключения_ и _DNS-сервер_.
 
 :::
 
 ## Ещё по теме
 
-- [Advanced settings](/adguard-vpn-for-ios/features/advanced-settings/)
-- [Exclusions](/adguard-vpn-for-ios/features/exclusions/)
+- [Расширенные настройки](/adguard-vpn-for-ios/features/advanced-settings/)
+- [Исключения](/adguard-vpn-for-ios/features/exclusions/)

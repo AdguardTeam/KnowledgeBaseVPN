@@ -5,6 +5,6 @@ sidebar_position: 3
 
 Эта функция позволяет сохранять избранные локации серверов в специальной вкладке для быстрого доступа без долгих поисков и прокручивания всего списка.
 
-To add a location to _Saved_, just swipe left on it. To remove it from _Saved_, do the same:
+Чтобы добавить локацию в _Сохранённые_, смахните её влево. Чтобы удалить её из _Сохранённых_, сделайте то же самое:
 
-![Saved locations add remove \*mobile](https://cdn.adtidy.org/content/release_notes/vpn/ios/v2.7/iosvpn-saved-locations-add-remove.gif)
+![Добавление и удаление сохранённых локаций \*mobile](https://cdn.adtidy.org/content/release_notes/vpn/ios/v2.7/iosvpn-saved-locations-add-remove.gif)

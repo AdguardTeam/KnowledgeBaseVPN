@@ -13,7 +13,7 @@ These articles explain the features available in AdGuard VPN for Android. Choose
 
     Save the server locations you use often and find them quickly in the _Saved_ tab.
 
-- [General settings](/adguard-vpn-for-android/features/general-settings/)
+- [Основные настройки](/adguard-vpn-for-android/features/general-settings/)
 
     Launch the app at system startup, choose a DNS server, enable Kill Switch, and change the theme.
 

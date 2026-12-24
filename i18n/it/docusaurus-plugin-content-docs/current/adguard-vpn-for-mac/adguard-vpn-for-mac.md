@@ -15,7 +15,7 @@ AdGuard VPN for Mac creates an encrypted tunnel between your device and a remote
 
 :::note Compatibility
 
-AdGuard VPN for Mac is currently supported on macOS 12 Monterey or later.
+AdGuard VPN for Mac is currently supported on macOS 13 Ventura or later.
 
 :::
 

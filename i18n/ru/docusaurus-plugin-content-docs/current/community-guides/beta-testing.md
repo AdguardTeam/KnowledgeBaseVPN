@@ -1,5 +1,5 @@
 ---
-title: How to join beta and nightly testing
+title: Как присоединиться к бета- и nightly-тестированию
 sidebar_position: 2
 ---
 
@@ -13,21 +13,21 @@ sidebar_position: 2
 
 ## Как стать бета- или nightly-тестировщиком
 
-Наши требования просты: используйте AdGuard VPN, переходите на бета- или nightly-версию, когда она станет доступной, и сообщайте о замеченных ошибках. You will need a [GitHub](https://github.com/) account to become our tester, so you might want to get that out of the way first.
+Наши требования просты: используйте AdGuard VPN, переходите на бета- или nightly-версию, когда она станет доступной, и сообщайте о замеченных ошибках. Чтобы стать тестировщиком, понадобится аккаунт [GitHub](https://github.com/), так что лучше завести его заранее.
 
-You will also need the device on which you will install the app and [the link to the beta testing page](https://adguard-vpn.com/beta.html). Там вы найдёте больше информации о том, как присоединиться к нашей программе и тестировать AdGuard VPN для Windows, Mac, Android, iOS, Linux и Браузерное расширение AdGuard VPN.
+Ещё понадобятся устройство, на которое вы установите приложение, и [ссылка на страницу бета-тестирования](https://adguard-vpn.com/beta.html). Там вы найдёте больше информации о том, как присоединиться к нашей программе и тестировать AdGuard VPN для Windows, Mac, Android, iOS, Linux и Браузерное расширение AdGuard VPN.
 
-Once on the beta testing page, all you have to do is choose between the beta and the nightly versions, download the respective build and fill in the [form](https://surveys.adguard.com/en/vpn_beta_testing_program/form.html) to apply.
+На странице бета-тестирования выберите бета- или nightly-версию, скачайте нужную сборку и заполните [форму](https://surveys.adguard.com/ru/vpn_beta_testing_program/form.html), чтобы подать заявку.
 
 :::note
 
-To get the beta or nightly build of AdGuard VPN for iOS, you must first install [TestFlight](https://apps.apple.com/app/testflight/id899247664) on your iOS device.
+Чтобы получить бета- или nightly-сборку AdGuard VPN для iOS, сначала установите [TestFlight](https://apps.apple.com/app/testflight/id899247664) на устройство с iOS.
 
 :::
 
-If you spot a bug in the build you are testing, learn how to report it in [How to report a bug](/community-guides/report-a-bug/).
+Если найдёте ошибку в тестируемой сборке, узнайте, как о ней сообщить, в статье [Как сообщить об ошибке](/community-guides/report-a-bug/).
 
 ## Ещё по теме
 
-- [How to report a bug](/community-guides/report-a-bug/)
-- [How to take a screenshot](/community-guides/take-screenshot/)
+- [Как сообщить об ошибке](/community-guides/report-a-bug/)
+- [Как сделать скриншот](/community-guides/take-screenshot/)
